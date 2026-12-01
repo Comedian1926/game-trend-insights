@@ -1,0 +1,407 @@
+{
+  "date": "2026-11-21",
+  "dataWindow": "2026-11-20 09:22 至 2026-11-21 09:22（北京时间），约 24 小时",
+  "source": "Grok Bot 内置 X 公共只读接口（search_news、search_posts_all、get_trends_by_woeid、get_posts_by_ids）",
+  "hotTopics": [
+    {
+      "title": "杰森·施里尔转述 Rockstar：〈GTA VI〉首日销售额 37.9 亿美元，称其为史上最大娱乐发行",
+      "description": "北京时间 11 月 21 日 03:23，记者 Jason Schreier 发帖称 Rockstar 表示《GTA VI》24 小时售出 37.9 亿美元，预售 3250 万套，使之成为史上最大娱乐发行。随后 DiscussingFilm、PopBase 等账号跟进同一数字，DiscussingFilm 帖采集时 8.7 万赞、132.5 万曝光。该数字以当事记者转述官方口径为准，非本刊自行核算。",
+      "links": [
+        {
+          "label": "Jason Schreier：Rockstar 称 24 小时 37.9 亿美元",
+          "url": "https://x.com/jasonschreier/status/2123859834642821599",
+          "stats": "3.9 万赞 / 3,295 转 / 290 评 / 761 引用 / 153.0 万曝光"
+        },
+        {
+          "label": "DiscussingFilm：史上最大娱乐发行",
+          "url": "https://x.com/DiscussingFilm/status/2123862288994369789",
+          "stats": "8.7 万赞 / 6,910 转 / 441 评 / 849 引用 / 132.5 万曝光"
+        },
+        {
+          "label": "PopBase：超过 GTA V 首日 8.157 亿美元",
+          "url": "https://x.com/PopBase/status/2123861239591776503",
+          "stats": "3.7 万赞 / 2,955 转 / 360 评 / 514 引用 / 66.2 万曝光"
+        }
+      ]
+    },
+    {
+      "title": "IShowSpeed 连续直播 52 小时通关，碰到 Jason 与 Lucia 双死结局当众崩溃",
+      "description": "切片账号 @KillaKreww 发帖称 IShowSpeed 成为第一个不停播 52 小时打完故事模式的主播，却抽到两人都死的最坏结局，当场哭出来。采集时该帖 16.8 万赞、932.1 万曝光，是本窗口游戏相关互动最高的一条。",
+      "links": [
+        {
+          "label": "52 小时通关后崩溃的切片帖",
+          "url": "https://x.com/KillaKreww/status/2123841138758967404",
+          "stats": "16.8 万赞 / 7,437 转 / 1,538 评 / 678 引用 / 932.1 万曝光"
+        }
+      ]
+    },
+    {
+      "title": "Take-Two CEO 被问〈GTA 7〉会不会做全球地图：我们 11 月 19 日才上线，哦，现在还是 11 月 19 日",
+      "description": "北京时间 11 月 21 日 00:30，Dexerto 放出 Strauss Zelnick 在播客里的回答：有人刚发售就问《GTA 7》能否以全世界为舞台，他回「We just went live with GTA 6 on November 19. Oh, it’s still November 19.」采集时 14.1 万赞、234.7 万曝光。稍后 CultureCrave、charlieINTEL 继续传播原话。",
+      "links": [
+        {
+          "label": "Dexerto 放出 CEO 原话",
+          "url": "https://x.com/Dexerto/status/2123816257136865791",
+          "stats": "14.1 万赞 / 3,686 转 / 641 评 / 354 引用 / 234.7 万曝光"
+        },
+        {
+          "label": "CultureCrave 跟进",
+          "url": "https://x.com/CultureCrave/status/2123868853918920805",
+          "stats": "8,011 赞 / 288 转 / 95 评 / 33 引用 / 14.5 万曝光"
+        },
+        {
+          "label": "charlieINTEL 跟进",
+          "url": "https://x.com/charlieINTEL/status/2123925893831872577",
+          "stats": "2,042 赞 / 71 转 / 51 评 / 14 引用 / 8.1 万曝光"
+        }
+      ]
+    },
+    {
+      "title": "有人惊讶 GTA 不适合小孩，回复区迅速回到一句：这系列从来就不是给小孩的",
+      "description": "针对把《GTA VI》当成全家能玩的作品的讨论，@luvistarzii 引用相关帖回了一句 “it’s never been for kids. what are you talking about?” 采集时 2.4 万赞、16.9 万曝光。X 新闻簇「Users Remind Everyone GTA Has Always Been for Adults Only」在北京时间 11 月 21 日 06:12 仍在更新。Nick Eh 30 较早前提出「家庭友好模式」的原帖落在本窗口之前，本期只记窗口内这条高互动回击。",
+      "links": [
+        {
+          "label": "“从来不是给小孩的”",
+          "url": "https://x.com/luvistarzii/status/2123823772297826579",
+          "stats": "2.4 万赞 / 1,756 转 / 30 评 / 20 引用 / 16.9 万曝光"
+        },
+        {
+          "label": "X 新闻簇：GTA 一直是成人向",
+          "url": "https://x.com/i/trending/2123900453557600412",
+          "stats": "X 新闻簇（约 2026-11-21 06:12 北京时间更新）"
+        }
+      ]
+    },
+    {
+      "title": "有人拿 300 美元的 Xbox Series S 流畅跑〈GTA VI〉，称它是史上最值的主机",
+      "description": "@ChicagoBulldawg 发帖说 Series S 当初大约 300 美元，现在跑《GTA VI》依然顺，称得上 historically 的性价比之王，采集时 3.0 万赞、118.2 万曝光。X 新闻簇「Xbox Series S Praised as Top Value Console After GTA 6 Test」同步在传播类似体验。",
+      "links": [
+        {
+          "label": "300 美元 Series S 跑 GTA VI",
+          "url": "https://x.com/ChicagoBulldawg/status/2123787962341372342",
+          "stats": "3.0 万赞 / 886 转 / 195 评 / 76 引用 / 118.2 万曝光"
+        },
+        {
+          "label": "X 新闻簇：Series S 被夸性价比",
+          "url": "https://x.com/i/trending/2123914561426481261",
+          "stats": "X 新闻簇"
+        }
+      ]
+    },
+    {
+      "title": "任天堂英国账号用「The. Hero. Of. Time.」推时之勇者，同时有人抱怨不想为它买 Switch",
+      "description": "北京时间 11 月 20 日 19:00，@NintendoUK 发了一句点读式文案 “The. Hero. Of. Time.” 为《塞尔达传说：时之笛》重制造势，采集时 1.5 万赞、97.2 万曝光。另一边 @N1Crush40fan 引用相关讨论，说很想玩但不想买「砖一样的」主机，该帖 992 赞、24.1 万曝光，回复区随后吵起 Switch 2。X 新闻簇也在谈重制与主机争议。",
+      "links": [
+        {
+          "label": "Nintendo UK：The. Hero. Of. Time.",
+          "url": "https://x.com/NintendoUK/status/2123733096063258742",
+          "stats": "1.5 万赞 / 1,370 转 / 115 评 / 173 引用 / 97.2 万曝光"
+        },
+        {
+          "label": "想玩但不想买主机",
+          "url": "https://x.com/N1Crush40fan/status/2123832048217464954",
+          "stats": "992 赞 / 22 转 / 469 评 / 63 引用 / 24.1 万曝光"
+        },
+        {
+          "label": "X 新闻簇：时之笛重制与 Switch 2 争论",
+          "url": "https://x.com/i/trending/2123925574766801295",
+          "stats": "X 新闻簇"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic 数学家发表 4 页声明，声称与 Claude 一起证明了黎曼猜想——目前仍是声明，不是经过核实的论文",
+      "description": "财经账号 @DeItaone 援引 Anthropic 数学家 Levent Alpöge 的说法：他相信自己与 Claude 合作证明了黎曼猜想及其更广泛的推广。日文账号 @hyuki 补充这是一份 4 页声明，写了概要、经过和致谢，并明确「不是论文」。该话题冲上全球趋势（Riemann 约 4.8 万推文，リーマン予想约 7,799 推文），但窗口内能核对的高互动原帖仍是这两条转述，证明本身未被本刊核实。",
+      "links": [
+        {
+          "label": "DeItaone 转述声明",
+          "url": "https://x.com/DeItaone/status/2123795923322966323",
+          "stats": "809 赞 / 79 转 / 77 评 / 49 引用 / 17.9 万曝光"
+        },
+        {
+          "label": "hyuki：这是 4 页声明，不是论文",
+          "url": "https://x.com/hyuki/status/2123850921885192624",
+          "stats": "242 赞 / 115 转 / 1 评 / 2 引用 / 2.1 万曝光"
+        }
+      ]
+    },
+    {
+      "title": "《塞尔达传说：天空之剑》北美发售满 15 周年",
+      "description": "2011 年 11 月 20 日，《天空之剑》在北美 Wii 上推出。粉丝站 @ZeldaUniverse 发纪念帖，采集时 1,592 赞、2.3 万曝光；@eStarland 等账号也在同一天跟纪念图。昨日已写过 Wii 与《黄昏公主》20 周年，这条是窗口内新出现的 15 周年节点。",
+      "links": [
+        {
+          "label": "Zelda Universe：15 周年",
+          "url": "https://x.com/ZeldaUniverse/status/2123748870836433171",
+          "stats": "1,592 赞 / 262 转 / 12 评 / 44 引用 / 2.3 万曝光"
+        },
+        {
+          "label": "eStarland 纪念图",
+          "url": "https://x.com/eStarland/status/2123823698968973698",
+          "stats": "672 赞 / 126 转 / 7 评 / 12 引用"
+        }
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "id": "1",
+      "name": "还是十九（Still Nineteen）",
+      "inspiration": {
+        "text": "Take-Two CEO 被问 GTA 7，回「我们 11 月 19 日才上线。哦，现在还是 11 月 19 日」，Dexerto 帖有 14.1 万赞、234.7 万曝光",
+        "url": "https://x.com/Dexerto/status/2123816257136865791"
+      },
+      "coreGameplay": "屏幕上的日历被钉在 11 月 19 日。对方不断把日期往后再拨、并丢出「下一作」问题；玩家要在日期跳走前把它按回去。",
+      "adHook": "发布会刚散，话筒伸过来问「那 GTA 7 呢？」CEO 看了一眼日历：「哦，现在还是 11 月 19 日。」",
+      "failSuccessPoint": "晚按一秒，日历翻到 11 月 20 日，房间塌成「请享受刚发行的作品」提示。连续挡下提问，日历盖上红色橡皮章 STILL 11/19。",
+      "difficulty": "低",
+      "whyFitUA": "原话本身就是钩子，动作只有按住/拨回日历，三秒能看懂，假访谈场景特别适合竖屏吐槽广告。"
+    },
+    {
+      "id": "2",
+      "name": "五十二小时（Fifty-Two）",
+      "inspiration": {
+        "text": "IShowSpeed 52 小时通关后抽到双死结局崩溃，切片帖有 16.8 万赞、932.1 万曝光",
+        "url": "https://x.com/KillaKreww/status/2123841138758967404"
+      },
+      "coreGameplay": "用长按给两名主角续能，进度条写成 52:00。松开或选错分歧，两人同时倒地，弹出最坏结局。",
+      "adHook": "直播间计时器跳到 52:00，主播说「打完了」。下一秒两名主角同时倒下，镜头切到他捂脸。",
+      "failSuccessPoint": "提前松手或点错选项，屏幕大红字 THE WORST ENDING，角色双倒。撑到终点并选对分支，才给一条「他们活下来了」的窄路。",
+      "difficulty": "低",
+      "whyFitUA": "通关崩溃是今天互动最高的游戏切片，长按续命和「最坏结局」都是买量里极常用的假挑战结构。"
+    },
+    {
+      "id": "3",
+      "name": "三百块跑通（Budget Box）",
+      "inspiration": {
+        "text": "有人说 300 美元的 Xbox Series S 依然流畅跑 GTA VI，称其是史上最值主机，该帖 3.0 万赞、118.2 万曝光",
+        "url": "https://x.com/ChicagoBulldawg/status/2123787962341372342"
+      },
+      "coreGameplay": "把体积巨大的开放世界「游戏块」塞进一只小小的 300 美元盒子。拖拽、挤压、卡扣，塞不进去就爆盒。",
+      "adHook": "左边是一座发光的城市模型，右边是巴掌大的白色小主机，价签写着 $300。大字：「塞得进去吗？」",
+      "failSuccessPoint": "硬塞导致盒子崩开、风扇飞出。找对齐卡口轻轻一压，城市缩进盒里，弹出「No lag」标贴。",
+      "difficulty": "低",
+      "whyFitUA": "贵与便宜、大世界与小盒子的反差一眼能看懂，拖拽塞入是最稳的休闲操作，适合比价和「穷鬼装备也通关」话术。"
+    },
+    {
+      "id": "4",
+      "name": "从来不是（Not For Kids）",
+      "inspiration": {
+        "text": "有人把 GTA 当成给小孩的游戏，回复「从来不是给小孩的」拿到 2.4 万赞",
+        "url": "https://x.com/luvistarzii/status/2123823772297826579"
+      },
+      "coreGameplay": "一道写着 Mature 17+ 的闸门立在门口。把乱闯的小孩光标挡回去，只让持有「17+」徽章的角色通过。",
+      "adHook": "家庭客厅里孩子伸手拿盘，屏幕弹出大红 ESRB：M。一行字打出来：It’s never been for kids.",
+      "failSuccessPoint": "放行小孩，闸门报警，光碟被家长收走。全部挡下后，闸门盖章 NEVER FOR KIDS，里面的成人关卡才打开一角。",
+      "difficulty": "低",
+      "whyFitUA": "评级争论当天就能做素材，拦截/放行是单指操作，失败反馈吵而清楚，不需要还原任何暴力画面。"
+    },
+    {
+      "id": "5",
+      "name": "作弊点餐（ChEAT Button）",
+      "inspiration": {
+        "text": "Just Eat 做了一只带「ChEAT」键的手柄，按下就会下单外卖；窗口内 IGN 跟进帖有 103 赞、4.8 万曝光",
+        "url": "https://x.com/IGN/status/2123642759055630745"
+      },
+      "coreGameplay": "连招时手柄正中多出一颗橙色 ChEAT 键。要避开它打完一局；误触就会在最大的连击点叫来一份外卖。",
+      "adHook": "对战正打到高潮，一只脏手指滑到中间那颗写着 ChEAT 的键上。下一秒，披萨上门，连击断了。",
+      "failSuccessPoint": "误触后骑手按门铃，对战失败，桌上堆起外卖。整局不碰那颗键，结算时键会亮一下表示「你忍住了」，再故意按一次才是奖励餐。",
+      "difficulty": "低",
+      "whyFitUA": "「多一颗会闯祸的键」是极好的假玩法，视觉就是手柄特写，和吃喝、连击失败绑定，素材成本很低。"
+    },
+    {
+      "id": "6",
+      "name": "进化八岔（Eevee Fork）",
+      "inspiration": {
+        "text": "11 月 21 日是日本「イーブイの日」；Serebii 同步宣布 TCG Pocket 的 Vee Vee! Eevee Missions，礼包只出伊布及其进化，该帖 800 赞、6.5 万曝光",
+        "url": "https://x.com/SerebiiNet/status/2123796420377391216"
+      },
+      "coreGameplay": "一只伊布跑到岔路口，八个进化方向同时亮起。在它跳起的一瞬间把正确的石头/环境拖到脚下，拖错就变成「四不像」再弹回。",
+      "adHook": "日历翻到 11 月 21 日，伊布站在八岔路口左右看。倒计时 3 秒：今天进化成谁？",
+      "failSuccessPoint": "拖慢或拖错，伊布卡在半进化，头发和尾巴各属一条路线，弹出 Try again。连对一条线，完成进化闪光落地。",
+      "difficulty": "中",
+      "whyFitUA": "当天就是伊布日，分支选择和「最后一秒改进化」非常适合试玩广告，造型变化本身就是视觉钩子。注意只用类似物种与节日氛围，不要直接使用官方角色与商标。"
+    },
+    {
+      "id": "7",
+      "name": "四页证明（Four Pages）",
+      "inspiration": {
+        "text": "有人转述 Anthropic 数学家与 Claude 合作「证明」黎曼猜想，但日文帖明确这只是 4 页声明而不是论文",
+        "url": "https://x.com/hyuki/status/2123850921885192624"
+      },
+      "coreGameplay": "把散落的四页纸按顺序叠好、把公式节点连线。未连完就按「I believe I have a proof」，纸页会起火；连完再盖章才算过关。",
+      "adHook": "黑板上写着「167 年未解」。一只手只要四页纸和一行字：I believe I have a proof。下一秒纸被问号烧掉。",
+      "failSuccessPoint": "提前宣布证明成功，页面碎成问号雨。四页对齐且连线闭合，才盖上「声明，不是论文」的限时章，再给下一关。",
+      "difficulty": "中",
+      "whyFitUA": "把「先宣布后证明」做成关卡，既蹭到热搜，又有连线解谜的清晰操作，失败包袱比成功更适合广告。"
+    },
+    {
+      "id": "8",
+      "name": "轮胎一推（One Push）",
+      "inspiration": {
+        "text": "一段把卡车轮胎推下山、轮胎快到离谱的视频在窗口内爆了，原帖 1.4 万赞、90.6 万曝光",
+        "url": "https://x.com/Guccistarboi/status/2123844355408769135"
+      },
+      "coreGameplay": "山坡上有一只巨大轮胎，只能推一次。力度要刚好：太轻它停在半坡，太重飞出画面砸到远处的车。",
+      "adHook": "赤脚站在草坡上，双手放上轮胎。字幕只有两个字：That speed。一推，轮胎瞬间消失在坡底。",
+      "failSuccessPoint": "力道不对，轮胎倒下或撞车。推准了，它沿坡画出一条直线，并在终点立住，弹出速度数字。",
+      "difficulty": "低",
+      "whyFitUA": "单一推力、夸张速度差，前三秒就能看完，是最典型的「你也来推一下」假挑战。"
+    },
+    {
+      "id": "9",
+      "name": "卡带六秒（Vine VHS）",
+      "inspiration": {
+        "text": "有人拍到纹身店里一盒装了大量经典 Vine 的绿壳 VHS，原帖 10.5 万赞、166.5 万曝光",
+        "url": "https://x.com/COOCHIECOWGIRL/status/2123814463950438673"
+      },
+      "coreGameplay": "把绿壳录像带推进老电视，每段只有六秒。要在画面结束前按暂停抓到梗的高潮帧，再倒带重来；按晚了磁带绞带。",
+      "adHook": "纹身店角落，绿盒 VHS 插进老电视，雪花过后出现六秒短片。大字：Vine 没了，这盘还在。",
+      "failSuccessPoint": "错过高潮帧，磁带缠成一团，屏幕雪花。连抓三段，电视弹出「Rewind Champ」。",
+      "difficulty": "中",
+      "whyFitUA": "怀旧物和限时点按很适合竖屏，道具造型独特，失败的绞带画面也干净好笑。素材需用自制六秒小剧场，不要直接搬原 Vine。"
+    },
+    {
+      "id": "10",
+      "name": "时之四点（Hero Beats）",
+      "inspiration": {
+        "text": "任天堂英国账号用四个点把「The. Hero. Of. Time.」读出来，为时之笛重制造势，该帖 1.5 万赞、97.2 万曝光",
+        "url": "https://x.com/NintendoUK/status/2123733096063258742"
+      },
+      "coreGameplay": "按四拍点亮四个词：The / Hero / Of / Time。节拍对上，主角才能迈出一步；点错或抢拍，词序打乱，人停在原地。",
+      "adHook": "黑屏上四个词逐个砸下来，中间是一声点读。第四拍落地，人物才从门口走出来。",
+      "failSuccessPoint": "拍点错乱，词变成乱序字幕，角色走反向。四拍全中，门打开并给出下一句更短的点读。",
+      "difficulty": "低",
+      "whyFitUA": "官方文案本身就是节奏游戏谱面，规则用一句话能讲完，适合做 3 秒开头和跟拍挑战。不要使用官方角色立绘与商标，只用点读节奏和剪影。"
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "1",
+      "name": "还是十九（Still Nineteen）",
+      "reason": "今天游戏区互动最高的原话之一，日历被钉死的画面几乎不用解释，假访谈结构也很好做素材。"
+    },
+    {
+      "id": "8",
+      "name": "轮胎一推（One Push）",
+      "reason": "动作只推一次，速度反差极强，和买量里常见的「力度挑战」完全同构，制作难度低。"
+    },
+    {
+      "id": "6",
+      "name": "进化八岔（Eevee Fork）",
+      "reason": "正好赶上日本「伊布日」，分支进化的最后一秒选择很适合试玩广告；注意避开官方形象与商标，改用节日气氛和类似物种即可。"
+    }
+  ],
+  "memes": [
+    {
+      "title": "Oh, it’s still November 19",
+      "description": "Take-Two CEO Strauss Zelnick 在《GTA VI》上线当天被问下一部会不会做全球地图，他先报出发售日，又补了一句「哦，现在还是 11 月 19 日」。Dexerto 放出后，这句话本身已经可以当反应图，用来挡所有「然后呢」的追问。",
+      "links": [
+        {
+          "label": "Dexerto 原帖",
+          "url": "https://x.com/Dexerto/status/2123816257136865791",
+          "stats": "14.1 万赞 / 3,686 转 / 641 评 / 354 引用 / 234.7 万曝光"
+        }
+      ],
+      "playableAngle": "把日历锁在 11 月 19 日，谁往后再翻或提起续作，就把它按回去。"
+    },
+    {
+      "title": "那 GTA 7 还能做什么",
+      "description": "发售刚过一天，@yandhiisntreal 认真发问 “what the fuck are they gonna do for GTA7”，采集时 5,205 赞、125.2 万曝光，评论区开始给下一作「开脑洞」。这和昨天已出现的「Day 1 of waiting for GTA 7」是同一条梗的下一拍，但该帖落在本窗口内。",
+      "links": [
+        {
+          "label": "原帖",
+          "url": "https://x.com/yandhiisntreal/status/2123878000282267653",
+          "stats": "5,205 赞 / 138 转 / 535 评 / 253 引用 / 125.2 万曝光"
+        }
+      ],
+      "playableAngle": "在一块已经被填满的地图上再挖空位：每加一个点子，地图就更挤，挤爆就重来。"
+    },
+    {
+      "title": "纹身店里的 Vine 录像带",
+      "description": "@COOCHIECOWGIRL 拍到姐姐的纹身店里有一盒绿壳 VHS，里面是大量经典 Vine，旁边就是老电视。采集时 10.5 万赞、166.5 万曝光，评论在怀念六秒视频时代。",
+      "links": [
+        {
+          "label": "原帖",
+          "url": "https://x.com/COOCHIECOWGIRL/status/2123814463950438673",
+          "stats": "10.5 万赞 / 5,764 转 / 150 评 / 338 引用 / 166.5 万曝光"
+        }
+      ],
+      "playableAngle": "把绿盒磁带推进老电视，六秒内点暂停抓高潮帧，点晚了就绞带。"
+    },
+    {
+      "title": "That speed：轮胎下山",
+      "description": "一段把卡车轮胎推下草坡的视频在窗口内传开，推一下之后轮胎快到让人愣住。@Guccistarboi 的帖采集时 1.4 万赞、90.6 万曝光，回复大多是在喊速度。",
+      "links": [
+        {
+          "label": "原帖",
+          "url": "https://x.com/Guccistarboi/status/2123844355408769135",
+          "stats": "1.4 万赞 / 1,654 转 / 1,219 评 / 315 引用 / 90.6 万曝光"
+        }
+      ],
+      "playableAngle": "山坡上只能推一次，力道不准就停半坡或飞出画面。"
+    },
+    {
+      "title": "「我和 Claude 证明了黎曼猜想」",
+      "description": "全球趋势出现 Riemann / リーマン予想。窗口内能核对的是 @DeItaone 和 @hyuki 的转述：Anthropic 数学家 Levent Alpöge 发表 4 页声明，称相信自己与 Claude 一起证明了黎曼猜想；hyuki 写明这不是论文，只是声明。不要把它当成已被学界确认的证明。",
+      "links": [
+        {
+          "label": "DeItaone 转述",
+          "url": "https://x.com/DeItaone/status/2123795923322966323",
+          "stats": "809 赞 / 79 转 / 77 评 / 49 引用 / 17.9 万曝光"
+        },
+        {
+          "label": "hyuki：4 页声明，不是论文",
+          "url": "https://x.com/hyuki/status/2123850921885192624",
+          "stats": "242 赞 / 115 转 / 1 评 / 2 引用 / 2.1 万曝光"
+        }
+      ],
+      "playableAngle": "四页纸连线，没连完就按「我已证明」会失败；连完只能盖「声明」章，而不是「证明成立」。"
+    },
+    {
+      "title": "イーブイの日（伊布日）",
+      "description": "11 月 21 日是日本的「イーブイの日」，全球趋势里该词条采集时约 2,234 条推文。Serebii 同时宣布 Pokémon TCG Pocket 的 Vee Vee! Eevee Missions 活动上线，礼包只出伊布及其进化。玩家插画帖互动分散，这条官方资讯帖相对完整可核对。",
+      "links": [
+        {
+          "label": "Serebii：Vee Vee! Eevee Missions",
+          "url": "https://x.com/SerebiiNet/status/2123796420377391216",
+          "stats": "800 赞 / 49 转 / 14 评 / 10 引用 / 6.5 万曝光"
+        },
+        {
+          "label": "趋势检索：イーブイの日",
+          "url": "https://x.com/search?q=%E3%82%A4%E3%83%BC%E3%83%96%E3%82%A4%E3%81%AE%E6%97%A5",
+          "stats": "全球趋势采集时约 2,234 条推文"
+        }
+      ],
+      "playableAngle": "八岔进化，最后一秒把环境或石头拖到脚下。"
+    },
+    {
+      "title": "フライドチキンの日（炸鸡日）",
+      "description": "同样是 11 月 21 日的日本纪念日，全球趋势采集时约 2,234 条推文，和伊布日并列出现。窗口内互动最高的是纪念日账号 @BqJ0M7gxaH3461 的告知帖，以及插画、肯德基讨论等跟风图。",
+      "links": [
+        {
+          "label": "纪念日告知帖",
+          "url": "https://x.com/BqJ0M7gxaH3461/status/2123884113459568915",
+          "stats": "164 赞 / 29 转 / 1 评 / 6 引用 / 2,654 曝光"
+        },
+        {
+          "label": "趋势检索：フライドチキンの日",
+          "url": "https://x.com/search?q=%E3%83%95%E3%83%A9%E3%82%A4%E3%83%89%E3%83%81%E3%82%AD%E3%83%B3%E3%81%AE%E6%97%A5",
+          "stats": "全球趋势采集时约 2,234 条推文"
+        }
+      ],
+      "playableAngle": "最后一根炸鸡出现时用石头剪刀布或快抢，抢慢了盘子就被端走。"
+    }
+  ],
+  "notes": [
+    "数据采集时间为 2026-11-21 09:22 前后（北京时间），互动数字以当时接口返回为准，之后还会继续上涨。",
+    "所有帖子链接与互动数据均来自 X 公共只读接口的真实返回；新闻簇链接来自 search_news 的 x.com/i/trending/ URL。未编造帖子或数据。",
+    "昨日已覆盖《GTA VI》正式开售、欧盟连体瓶盖、Volvy 史莱姆、Wii /《黄昏公主》20 周年、GameStop CEO 批评全数字发行等，本期不再重复这些选题，只写本窗口内新出现的销量数字、通关切片、CEO 原话和后续争论。",
+    "37.9 亿美元及 3250 万套预售均来自 Jason Schreier 转述的 Rockstar 口径，以及 DiscussingFilm、PopBase 的跟进帖，不是本刊自行统计。",
+    "Nick Eh 30 提出家庭友好模式、以及「健身房练出 muscle mommy / Fat Jason」等高互动原帖的发布时间早于本窗口，故不作为本期主链接。",
+    "Just Eat「ChEAT」手柄的 Dexerto 报道帖发布于北京时间 11 月 20 日 00:38，早于本窗口；选题灵感改用窗口内 IGN 的跟进帖。",
+    "黎曼猜想相关只记录「4 页声明、声称与 Claude 合作」这一事实，不把它写成已被确认的数学证明。",
+    "全球趋势里的 #ウルトラマンテオ（官方预告帖 963 赞、9.2 万曝光）、任天堂の日、#SmackDown、足球名单等，或与选题关系弱，或缺少可核对的高互动原帖，故未单列热点。爆裂1億是某视频冲 1 亿次播放的倒计时热搜，窗口内原帖互动都很低，未写入本期。",
+    "SpongeBob 主题曲接龙在窗口内互动极高，但后续大量走向露骨改词，不适合做 playable 素材，故未收入热梗。",
+    "截至采集时，公开仓库的 issues 只到 2026-11-15.json；11-16 至 11-20 的本地稿此前尚未推送。"
+  ]
+}

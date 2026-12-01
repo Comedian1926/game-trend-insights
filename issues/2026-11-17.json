@@ -1,0 +1,402 @@
+{
+  "date": "2026-11-17",
+  "dataWindow": "2026-11-16 09:23 至 2026-11-17 09:23（北京时间），约 24 小时",
+  "source": "Grok Bot 内置 X 公共只读接口（search_news、search_posts_all、get_trends_by_woeid、get_users_posts）",
+  "memes": [
+    {
+      "title": "Robert Pattinson is James Bond",
+      "description": "11 月 16 日晚（北京时间 23:00），007 官方账号连发三帖，宣布罗伯特·帕丁森出任新一任詹姆斯·邦德，接棒丹尼尔·克雷格；影片由丹尼斯·维伦纽瓦执导、史蒂文·奈特编剧，暂定 2028 年上映。主帖「Robert Pattinson is James Bond」采集时已超 117 万赞、4600 万曝光，同期「Identity Confirmed」预告也破 66 万赞。Bond、Daniel Craig、Sean Connery、Robert Pattinson 同时冲上全球趋势。",
+      "links": [
+        {
+          "label": "007 官方宣布",
+          "url": "https://x.com/007/status/2122343950308540474",
+          "stats": "118 万赞 / 18.4 万转 / 2.1 万评 / 7.7 万引用 / 4655 万曝光"
+        },
+        {
+          "label": "Identity Confirmed 预告",
+          "url": "https://x.com/007/status/2122343820180275593",
+          "stats": "66 万赞 / 10.5 万转 / 9,979 评 / 3.7 万引用 / 3606 万曝光"
+        }
+      ],
+      "playableAngle": "经典枪管圆圈里走来一个剪影，3 秒内把脸拖进圆心拍准。对上就打出「Identity Confirmed」金闪，对错就露出没换装的暮光男主。主题曲一起，钩子不用解释。"
+    },
+    {
+      "title": "AI won’t take my job. Robert Pattinson will",
+      "description": "官宣后几分钟内，一条「AI 不会抢走我的工作。罗伯特·帕丁森会。」迅速成为当天最可复制的反应模板，采集时 16.2 万赞、2.6 万转。人们把帕丁森写成会来接走任何岗位的人：传记主角、实验室助理、乃至于「你自己的人生」。X 新闻簇也把这波称为 job-stealing memes。",
+      "links": [
+        {
+          "label": "原帖",
+          "url": "https://x.com/ibukksss/status/2122352532794360168",
+          "stats": "16.2 万赞 / 2.6 万转 / 163 评 / 618 引用 / 139 万曝光"
+        },
+        {
+          "label": "X 新闻簇",
+          "url": "https://x.com/i/trending/2122391354655592642",
+          "stats": "X 新闻簇（约 2026-11-17 07:50 北京时间更新）"
+        }
+      ],
+      "playableAngle": "前 3 秒打出上半句「AI 不会抢走我的工作。」停半拍，帕丁森推开办公室的门，把你的工牌换成他的名字。左右把人推出去，推慢了他就坐到你椅子上眨眼。文案即钩子。"
+    },
+    {
+      "title": "Twilight 18 年前就预言了邦德",
+      "description": "粉丝翻出 2008 年《暮光之城》里的一段校园戏：同学在发蒙特卡洛舞会传单，嘴里说「gambling, tuxedos and Bond... James Bond」，镜头随即切到帕丁森饰演的爱德华。官宣后这段「18 年预言」被当成命运彩蛋四处转发，X 新闻簇也单独成条。",
+      "links": [
+        {
+          "label": "预言场面说明",
+          "url": "https://x.com/Cinema_Odyssey_/status/2122412251294605715",
+          "stats": "5 赞 / 1 转 / 0 评 / 0 引用 / 169 曝光"
+        },
+        {
+          "label": "X 新闻簇",
+          "url": "https://x.com/i/trending/2122377865278726304",
+          "stats": "X 新闻簇（约 2026-11-17 07:17 北京时间更新）"
+        }
+      ],
+      "playableAngle": "让玩家把 2008 年的舞会传单拖到 2026 年的枪管海报上对位。对上就「预言应验」，对不上传单飞走、爱德华还站在中学校园里。"
+    },
+    {
+      "title": "天气频道开始播游戏天气预报",
+      "description": "距离《GTA VI》发售只剩两天，The Weather Channel 官方发帖称 Rockstar 给了他们里奥尼达（以当代佛罗里达为原型）动态天气的独家预览，并放出新截图。气象台认真预报一款还没发售的游戏，本身就成了梗。官帖采集时 4.9 万赞、207 万曝光，是过去 24 小时游戏区互动最高的单一事件之一。",
+      "links": [
+        {
+          "label": "The Weather Channel 官方",
+          "url": "https://x.com/weatherchannel/status/2122429589326798848",
+          "stats": "4.9 万赞 / 5,493 转 / 449 评 / 913 引用 / 207 万曝光"
+        }
+      ],
+      "playableAngle": "天气预报片头突然切到游戏公路，主播出词「Leonida 今天有飓风」。左右滑躲开暴雨、积水和飞来的棕榈树，躲过就出太阳，没躲开就被天气砸飞。"
+    },
+    {
+      "title": "瑞士 2 小时，尼日利亚 150 小时",
+      "description": "一张对比各国买下 79.99 美元版《GTA VI》所需工作时间的图继续在刷：瑞士大约 2 小时，尼日利亚要 150 小时。原帖下方立刻出现「该移民了」「谁赞助我签证」的回复，把发售倒计时变成了一次薪资羞耻。X 新闻簇也用同一组数字做了标题。",
+      "links": [
+        {
+          "label": "原帖",
+          "url": "https://x.com/bigchog/status/2122278023139615188",
+          "stats": "171 赞 / 1 转 / 83 评 / 5 引用 / 5,831 曝光"
+        },
+        {
+          "label": "X 新闻簇",
+          "url": "https://x.com/i/trending/2122315919858806796",
+          "stats": "X 新闻簇（约 2026-11-16 21:14 北京时间更新）"
+        }
+      ],
+      "playableAngle": "并排两条工时进度条，按住「上班」往盒子里填时间。瑞士两下就买到，换到别的国家就要狂点。钱不够盒子就锁着，填满的瞬间购物车爆开。"
+    },
+    {
+      "title": "列出你的六部年度最佳",
+      "description": "The Game Awards 官方先预告北京时间 11 月 18 日 01:00（美东 11 月 17 日正午）揭晓全部提名，随后发帖「Prediction time: List the six games you think will be nominated for Game of the Year tomorrow」。预测帖引来 1,225 条回复、52 万曝光，名单里反复出现 GTA VI、生化危机：安魂曲、时之笛重制、Phantom Blade Zero、Control Resonant、007 First Light。",
+      "links": [
+        {
+          "label": "官方征集预测",
+          "url": "https://x.com/thegameawards/status/2122393020054323647",
+          "stats": "4,536 赞 / 196 转 / 1,225 评 / 493 引用 / 52.3 万曝光"
+        },
+        {
+          "label": "官方揭晓预告",
+          "url": "https://x.com/thegameawards/status/2122357032435290167",
+          "stats": "2,905 赞 / 308 转 / 133 评 / 79 引用 / 11 万曝光"
+        }
+      ],
+      "playableAngle": "六个空着的金框倒计时，把热门游戏封面拖进去。时间一到揭晓：对上的发光，拖错的被红叉弹飞。今晚揭晓前特别适合做「你来提名」式假挑战。"
+    },
+    {
+      "title": "将棋の日",
+      "description": "11 月 17 日是日本「将棋的日子」，源自江户时代御城将棋的惯例，今天冲上全球与日本趋势。纪念帖和棋盘插画同步出现，虽然单帖赞数不及邦德官宣，但是日日历级、规则视觉非常干净的梗。",
+      "links": [
+        {
+          "label": "纪念帖",
+          "url": "https://x.com/BqJ0M7gxaH3461/status/2122434608193282414",
+          "stats": "168 赞 / 31 转 / 1 评 / 3 引用 / 1,839 曝光"
+        },
+        {
+          "label": "趋势搜索",
+          "url": "https://x.com/search?q=%E5%B0%86%E6%A3%8B%E3%81%AE%E6%97%A5",
+          "stats": "采集时为全球及日本趋势词"
+        }
+      ],
+      "playableAngle": "棋盘上只剩一格能下，把一枚棋子拖到王的面前。将死就金闪「詰み」，下错就被对方一口吃掉。规则可以压到「放对格子就赢」，很适合节日当天的短素材。"
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "1",
+      "name": "里奥尼达预报（Leonida Forecast）",
+      "reason": "天气频道官帖 4.9 万赞、207 万曝光，是过去 24 小时游戏区最硬的新画面。天气预报片头切进游戏公路、左右滑躲飓风，3 秒就能看懂，又正好卡在 GTA VI 发售前 48 小时。"
+    },
+    {
+      "id": "2",
+      "name": "过审排队（Review Queue）",
+      "reason": "Steam 审核积压是今天独立游戏圈最具体的痛点（Dexerto 报道帖 2.3 万赞）。「从 12 天长队里点掉 AI 垃圾才能过审」既好做，也和晓枫的受众完全同频，失败和爽点都不用解释。"
+    },
+    {
+      "id": "3",
+      "name": "帕特接班（Pattinson Takeover）",
+      "reason": "「AI 不会抢走我的工作，帕丁森会」是今天全站最可复制的梗（原帖 16.2 万赞），文案本身就是广告第一句。推门、换工牌、把人推出去，制作难度低，跨文化也能秒懂。"
+    }
+  ],
+  "hotTopics": [
+    {
+      "title": "The Game Awards 提名将于北京时间今晚深夜揭晓，官方预测帖已过 52 万曝光",
+      "description": "Geoff Keighley 将在美东 11 月 17 日正午（北京时间 11 月 18 日 01:00）直播公布包括年度最佳在内的 30 多个类别提名，颁奖礼本身定在 12 月 10 日。官方征集「列出你心中的六部 GOTY」一帖引来 1,225 条回复；讨论焦点是尚未发售、但 11 月 19 日上线因此仍卡进截止线的《GTA VI》会不会直接进年度最佳。",
+      "links": [
+        {
+          "label": "官方征集预测",
+          "url": "https://x.com/thegameawards/status/2122393020054323647",
+          "stats": "4,536 赞 / 196 转 / 1,225 评 / 493 引用 / 52.3 万曝光"
+        },
+        {
+          "label": "官方揭晓预告",
+          "url": "https://x.com/thegameawards/status/2122357032435290167",
+          "stats": "2,905 赞 / 308 转 / 133 评 / 79 引用 / 11 万曝光"
+        },
+        {
+          "label": "X 新闻簇",
+          "url": "https://x.com/i/trending/2122478320315207774",
+          "stats": "X 新闻簇（约 2026-11-17 08:00 北京时间更新）"
+        }
+      ]
+    },
+    {
+      "title": "天气频道放出《GTA VI》里奥尼达天气预报，距发售仅剩两天",
+      "description": "The Weather Channel 说 Rockstar 向他们提供了里奥尼达动态天气的独家预览，并配发新截图。游戏背景是以当代佛罗里达为原型的虚构州，官帖强调「Nobody knows weather like we do」。采集时 4.9 万赞、207 万曝光，把发售倒计时从预告片拉到了「明天出门带不带伞」。",
+      "links": [
+        {
+          "label": "The Weather Channel 官方",
+          "url": "https://x.com/weatherchannel/status/2122429589326798848",
+          "stats": "4.9 万赞 / 5,493 转 / 449 评 / 913 引用 / 207 万曝光"
+        }
+      ]
+    },
+    {
+      "title": "Steam 审核排队拉长到约 12 个工作日，独立游戏被迫推迟，开发者怪 AI 投稿堵塞",
+      "description": "多位独立开发者反映，Steam 审核已从常见的 3–7 天拖到约 12 个工作日，计划今日上线的作品只能临时改期。Dexerto 的报道帖成为讨论核心（2.3 万赞）；开发者认为队列被「AI slop」堵塞。X 新闻簇还提到 Valve 要求提交前先在 Steam 里自玩 5 分钟，但 Valve 并未把积压直接归咎于 AI。同一窗口里，SRPG《Food Devils》宣布等了近一个月才过审。与此同时，橡胶管风格恐怖游戏《The Last Reel》因主动披露使用 AI 资产，在社区里招来抵制——诚实标注的作品被骂、混进队列的反而更安全，两件事叠在同一天。",
+      "links": [
+        {
+          "label": "Dexerto 报道",
+          "url": "https://x.com/Dexerto/status/2122268477352292838",
+          "stats": "2.3 万赞 / 704 转 / 187 评 / 77 引用 / 35.5 万曝光"
+        },
+        {
+          "label": "Food Devils 过审说明",
+          "url": "https://x.com/StudioDaimon/status/2122375419252842542",
+          "stats": "516 赞 / 136 转 / 30 评 / 13 引用 / 9,218 曝光"
+        },
+        {
+          "label": "审核积压新闻簇",
+          "url": "https://x.com/i/trending/2122323249237500139",
+          "stats": "X 新闻簇（约 2026-11-17 01:11 北京时间更新）"
+        },
+        {
+          "label": "The Last Reel 抵制新闻簇",
+          "url": "https://x.com/i/trending/2122273057653809539",
+          "stats": "X 新闻簇（约 2026-11-16 21:37 北京时间更新）"
+        }
+      ]
+    },
+    {
+      "title": "宫本茂 74 岁生日当天，成为 AIAS 首届 Legend Award 得主",
+      "description": "美国互动艺术与科学学院新设 Legend Award，十年至多颁发一次，首位得主是宫本茂。他将在 2027 年 2 月 18 日拉斯维加斯第 30 届 D.I.C.E. Awards 上受奖。日文媒体强调他 1998 年已入选同一机构的名人堂，这次是更高规格的新荣誉；消息正好撞上他的 74 岁生日。",
+      "links": [
+        {
+          "label": "游戏のはなし",
+          "url": "https://x.com/gamenohanashi/status/2122407505733235186",
+          "stats": "203 赞 / 43 转 / 2 评 / 2 引用 / 1.7 万曝光"
+        },
+        {
+          "label": "Andy Robinson / VGC",
+          "url": "https://x.com/Andy_VGC/status/2122383515438440504",
+          "stats": "115 赞 / 12 转 / 4 评 / 0 引用 / 2,844 曝光"
+        },
+        {
+          "label": "X 新闻簇",
+          "url": "https://x.com/i/trending/2122410090674450590",
+          "stats": "X 新闻簇（约 2026-11-17 06:15 北京时间更新）"
+        }
+      ]
+    },
+    {
+      "title": "Lies of P 总监通关并盛赞《Phantom Blade Zero》是「ultimate action game」",
+      "description": "武侠动作 RPG《Phantom Blade Zero》10 月 29 日已在 PS5 与 PC 发售，过去 24 小时因一句开发者互评再起热度：Lies of P 总监通关后称它是「the ultimate action game」。该帖 1,932 赞、3.7 万曝光，同时它频繁出现在 TGA 年度最佳预测名单里，和即将揭晓的提名绑定在一起。",
+      "links": [
+        {
+          "label": "Lies of P 总监评价转述",
+          "url": "https://x.com/GermanStrands/status/2122303133225300399",
+          "stats": "1,932 赞 / 133 转 / 34 评 / 11 引用 / 3.7 万曝光"
+        }
+      ]
+    },
+    {
+      "title": "买《GTA VI》要工作几小时：瑞士约 2 小时，尼日利亚 150 小时",
+      "description": "对比各国平均工时才能买下 79.99 美元标准版的图表在传播。原帖用瑞士约 2 小时对尼日利亚 150 小时做对比，回复区迅速变成「该搬家了」；X 新闻簇补充瑞士更精确的算法是 2 小时 25 分，并称美国大约是尼日利亚的四分之一。发售前的价格讨论，从「贵不贵」滑向了「你的时间值多少」。",
+      "links": [
+        {
+          "label": "工时对比原帖",
+          "url": "https://x.com/bigchog/status/2122278023139615188",
+          "stats": "171 赞 / 1 转 / 83 评 / 5 引用 / 5,831 曝光"
+        },
+        {
+          "label": "X 新闻簇",
+          "url": "https://x.com/i/trending/2122315919858806796",
+          "stats": "X 新闻簇（约 2026-11-16 21:14 北京时间更新）"
+        }
+      ]
+    },
+    {
+      "title": "007 官方宣布罗伯特·帕丁森出任新邦德，与《007 First Light》提名讨论叠在一起",
+      "description": "游戏圈之外，当天最大的文化事件是帕丁森被官宣为第七位官方邦德，将拍摄维伦纽瓦执导的第 26 部邦德电影。主帖采集时超过 117 万赞、4600 万曝光。对游戏选题的意义在于：同一时间 TGA 预测名单里反复出现 IO Interactive 的《007 First Light》，真人换角和游戏提名在同一周撞车，枪管、身份确认、换脸都是现成的视觉钩子。",
+      "links": [
+        {
+          "label": "007 官方宣布",
+          "url": "https://x.com/007/status/2122343950308540474",
+          "stats": "118 万赞 / 18.4 万转 / 2.1 万评 / 7.7 万引用 / 4655 万曝光"
+        },
+        {
+          "label": "X 新闻簇",
+          "url": "https://x.com/i/trending/2121966030541226423",
+          "stats": "X 新闻簇（约 2026-11-17 08:22 北京时间更新）"
+        }
+      ]
+    },
+    {
+      "title": "《半衰期 2》发行 22 周年，The Game Awards 官方发帖纪念",
+      "description": "2004 年 11 月 16 日发售的《半衰期 2》迎来 22 周年。就在提名揭晓前夜，@thegameawards 发了一张纪念图，采集时 3,007 赞、近 4.5 万曝光。它不是当天最大的新闻，但却是提名季里一次干净的经典回声。",
+      "links": [
+        {
+          "label": "The Game Awards 官方",
+          "url": "https://x.com/thegameawards/status/2122482597229994404",
+          "stats": "3,007 赞 / 419 转 / 50 评 / 52 引用 / 4.5 万曝光"
+        }
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "id": "1",
+      "name": "里奥尼达预报（Leonida Forecast）",
+      "inspiration": {
+        "text": "The Weather Channel 放出《GTA VI》里奥尼达动态天气预报",
+        "url": "https://x.com/weatherchannel/status/2122429589326798848"
+      },
+      "coreGameplay": "在一条佛罗里达公路上左右滑，躲开从预报条砸下来的飓风、暴雨和飞来的棕榈树，撑过 30 秒天气轮转。",
+      "adHook": "电视天气预报片头响起，主播出词「Leonida 今天有飓风」，镜头直接切进游戏里的湿滑公路。",
+      "failSuccessPoint": "没躲开就被棕榈树抽飞、车子灌进洪水；连续躲过暴雨后突然放晴，路面反光、达成「Clear Skies」。",
+      "difficulty": "低",
+      "whyFitUA": "官方截图和气象台语气都是现成视觉，天气灾害躲闪是买量里最熟的单一操作，又卡在发售前 48 小时的注意力高峰。"
+    },
+    {
+      "id": "2",
+      "name": "过审排队（Review Queue）",
+      "inspiration": {
+        "text": "Steam 审核积压约 12 个工作日，开发者认为队列被 AI 投稿堵塞",
+        "url": "https://x.com/Dexerto/status/2122268477352292838"
+      },
+      "coreGameplay": "你的游戏卡在一条 12 天长队里，点掉混进来的「AI 垃圾」才能往前插队；可选关卡是提交前必须把一局容易崩的 build 撑满 5 分钟。",
+      "adHook": "进度条写着「Steam 审核：还剩 12 个工作日」，旁边不断涌进封面几乎一样的 AI 游戏。",
+      "failSuccessPoint": "点漏一个 slop 就被挤回队尾，或第 4 分 59 秒 build 崩溃；清掉一排垃圾后绿灯亮起「Approved to Launch」。",
+      "difficulty": "低",
+      "whyFitUA": "独立开发者会心一笑，识别/排队/倒计时都是成熟买量框架，失败反馈明确，也很容易做成「你来帮这款游戏过审」的假挑战。"
+    },
+    {
+      "id": "3",
+      "name": "帕特接班（Pattinson Takeover）",
+      "inspiration": {
+        "text": "爆梗「AI 不会抢走我的工作。罗伯特·帕丁森会。」",
+        "url": "https://x.com/ibukksss/status/2122352532794360168"
+      },
+      "coreGameplay": "你在工位上做事，帕丁森不断推门进来换你的工牌；左右拖把他推出门，下一秒他又出现在下一个岗位。",
+      "adHook": "先打出「AI 不会抢走我的工作。」停半拍，西装帕丁森推开门，字幕补上「罗伯特·帕丁森会。」",
+      "failSuccessPoint": "推慢了他就坐在你椅子上眨眼、工牌变成他的名字；连续推出去则工牌弹回，打出「Job Secured」。",
+      "difficulty": "低",
+      "whyFitUA": "16 万赞全球模板，文案本身就是前 3 秒台词，无需解释规则，办公室推人的动作也极短、极好做成 HTML5。"
+    },
+    {
+      "id": "4",
+      "name": "六格提名（Six Slots）",
+      "inspiration": {
+        "text": "The Game Awards 官方征集「列出你心中的六部年度最佳」",
+        "url": "https://x.com/thegameawards/status/2122393020054323647"
+      },
+      "coreGameplay": "把六张游戏封面拖进金色提名框，倒计时结束揭晓；对上的发光，拖错的被红叉弹走。",
+      "adHook": "六个空着的金框和一句「提名还有 N 小时」，封面从两侧飞进来等你抓。",
+      "failSuccessPoint": "你最爱的那张被踢出框、只差一个名额；六个全中就彩带落下，打出「Perfect Ballot」。",
+      "difficulty": "低",
+      "whyFitUA": "今晚就要揭晓，时效极强；拖放零学习成本，适合做「你来提名」式互动广告，揭晓后还可以把正确答案做成对照版。"
+    },
+    {
+      "id": "5",
+      "name": "工时购入（Wage Hours）",
+      "inspiration": {
+        "text": "买《GTA VI》所需工时：瑞士约 2 小时，尼日利亚 150 小时",
+        "url": "https://x.com/bigchog/status/2122278023139615188"
+      },
+      "coreGameplay": "按住「上班」把工时填进钱包，不同国家填满 79.99 美元盒子的速度差巨大；可切换国家对比。",
+      "adHook": "并排两条进度条：「瑞士 2 小时 / 尼日利亚 150 小时」，盒子在柜台后面锁着。",
+      "failSuccessPoint": "工资条见底、盒子仍锁着，弹出「还差 XX 小时」；填满的瞬间购物车爆开、拿到钥匙。",
+      "difficulty": "低",
+      "whyFitUA": "数字对比本身就是钩子，按住填充的操作一眼能懂，也方便按地区换皮做本地化素材。"
+    },
+    {
+      "id": "6",
+      "name": "身份确认（Identity Confirmed）",
+      "inspiration": {
+        "text": "007 官方预告帖「Identity Confirmed」",
+        "url": "https://x.com/007/status/2122343820180275593"
+      },
+      "coreGameplay": "在经典枪管圆圈里左右校准走来的剪影，在白点亮起的瞬间点下去确认身份。",
+      "adHook": "枪管视角、脚步声，字幕只写 Identity Confirmed，还没露脸。",
+      "failSuccessPoint": "点早了露出没换装的暮光造型，点晚了剪影走掉；对准则白点爆开、主题曲砸下来。",
+      "difficulty": "低",
+      "whyFitUA": "邦德枪管是全球认知资产，和今天的官宣强绑定，点按时机也是最标准的 3 秒挑战。"
+    },
+    {
+      "id": "7",
+      "name": "终极格挡（Ultimate Parry）",
+      "inspiration": {
+        "text": "Lies of P 总监通关后称《Phantom Blade Zero》是「ultimate action game」",
+        "url": "https://x.com/GermanStrands/status/2122303133225300399"
+      },
+      "coreGameplay": "刀光劈来时在窄窗口里点按格挡，连续完美格挡进入处决；点早或点晚直接破防。",
+      "adHook": "武侠刀光特写，字幕打出「ultimate action game」，第一刀马上朝屏幕劈下来。",
+      "failSuccessPoint": "格挡失败被一击倒地；三连完美格挡后镜头拉近、反击斩出漫天刀光。",
+      "difficulty": "中",
+      "whyFitUA": "招式对位是动作买量的常用钩子，今晚又可能出现在 TGA 提名里，短窗口格挡很容易做成「你来挡这一刀」的假挑战。"
+    },
+    {
+      "id": "8",
+      "name": "传奇桶（Legend Barrel）",
+      "inspiration": {
+        "text": "宫本茂成为 AIAS 首届、十年至多一次的 Legend Award 得主",
+        "url": "https://x.com/gamenohanashi/status/2122407505733235186"
+      },
+      "coreGameplay": "在脚手架上左右移动，跳过滚下来的木桶，接到从上方落下的 Legend Award。",
+      "adHook": "8-bit 脚手架和木桶，旁白：「十年才颁发一次的奖，正在落下来。」",
+      "failSuccessPoint": "被木桶砸中掉下平台；接到奖杯则烟花炸开，打出「Legend」。",
+      "difficulty": "低",
+      "whyFitUA": "直接借用大金刚的集体记忆，规则为零，生日+新奖项提供当天的话题由头，制作成本也很低。"
+    },
+    {
+      "id": "9",
+      "name": "预言对位（Prom Flyer）",
+      "inspiration": {
+        "text": "《暮光之城》2008 年舞会传单被指预言帕丁森成为邦德",
+        "url": "https://x.com/Cinema_Odyssey_/status/2122412251294605715"
+      },
+      "coreGameplay": "把 18 年前的「Bond, James Bond」舞会传单拖到今天的枪管海报上对齐，对上就完成预言。",
+      "adHook": "中学校园、蒙特卡洛传单，一句「Bond... James Bond」说完，镜头切到现在的枪管。",
+      "failSuccessPoint": "对不齐传单就被风吹走，人还停在 2008；对上则校服换成西装，打出「18 Years Later」。",
+      "difficulty": "低",
+      "whyFitUA": "时间跨越的反差很好做前后对比素材，拖放对齐也是轻操作，适合做「原来早就写好了」的假挑战。"
+    }
+  ],
+  "notes": [
+    "数据采集时间为 2026-11-17 09:23 前后（北京时间），互动数字以当时接口返回为准，之后还会继续上涨。",
+    "所有帖子链接与互动数据均来自 X 公共只读接口的真实返回；新闻簇链接来自 search_news 的 x.com/i/trending/ URL。未编造帖子或数据。",
+    "「Valve 要求提交前先在 Steam 自玩 5 分钟」来自 X 新闻簇与窗口内讨论帖，Dexerto 主帖只报道了审核积压与「AI slop」说法，Valve 官方并未把积压直接归咎于 AI。该细节未当成高互动原帖使用。",
+    "《The Last Reel》抵制在新闻簇中明确存在，但窗口内能找到的相关原帖互动很低（多数不足 2 赞），故只作为 Steam/AI 热点的并列背景，不单独做成高互动条目。",
+    "已避开近几日用过的方向：Xbox 开机动画/Playback（11-16、11-13）、GTA「最后一程」告别巡游与「真假迈阿密」鉴别（11-16、11-12）、天际「终于醒了」（11-15）。GTA 今天改用天气频道预报和工时购买图两个新角度。",
+    "全球趋势里 #ローソン盛りすぎチャレンジ、#ゴンチャの新作／あまおうホリデー、#今日からお前は／#caengames 确实在榜，但检索到的几乎都是活动抽卡或改名模板刷屏，单帖赞数接近 0，故未写入热梗，以免把营销刷屏写成自然爆款。",
+    "search_posts_all 不支持 min_likes 等互动过滤，热帖是在时间窗内检索后按赞/转/引用/曝光排序选出。",
+    "截至采集时，公开站点与仓库最新一期仍为 2026-11-15；11-16 期刊亦尚未上线。"
+  ]
+}

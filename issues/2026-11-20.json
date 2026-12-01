@@ -1,0 +1,437 @@
+{
+  "date": "2026-11-20",
+  "dataWindow": "2026-11-19 09:18 至 2026-11-20 09:18（北京时间），约 24 小时",
+  "source": "Grok Bot 内置 X 公共只读接口（search_news、search_posts_all、get_trends_by_woeid）",
+  "hotTopics": [
+    {
+      "title": "Rockstar 官宣《GTA VI》已在 PS5 与 Xbox Series X|S 上线，当天话题从「能不能买到」转向「到底怎么玩」",
+      "description": "北京时间 11 月 19 日 22:06，Rockstar 发出正式开售帖，采集时 10.1 万赞、217.9 万曝光，是今天游戏类官宣里互动最高的一条。昨天这期已经写过评分解禁和按当地午夜滚动解锁，今天新出来的是这张「Now available」以及开玩后的槽点：不少人在讨论全平台锁定 30 帧（含 PS5 Pro）、暂无 PC 版，以及发售日细节截图。30 帧相关单帖互动普遍不高，但 X 新闻簇「GTA VI Locked at 30 FPS on All Current Consoles」在北京时间 11 月 20 日 07:02 仍在更新。全球和美国趋势里，Lucia、Jason 持续占位。",
+      "links": [
+        {
+          "label": "Rockstar：现已发售",
+          "url": "https://x.com/RockstarGames/status/2123417684985495637",
+          "stats": "10.1 万赞 / 1.3 万转 / 5,696 评 / 1,033 引用 / 217.9 万曝光"
+        },
+        {
+          "label": "X 新闻簇：全平台锁定 30 帧",
+          "url": "https://x.com/i/trending/2123410947125731454",
+          "stats": "X 新闻簇（约 2026-11-20 07:02 北京时间更新）"
+        },
+        {
+          "label": "X 新闻簇：PC 玩家还在等",
+          "url": "https://x.com/i/trending/2123492118509572597",
+          "stats": "X 新闻簇（约 2026-11-20 07:02 北京时间更新）"
+        }
+      ]
+    },
+    {
+      "title": "Notch 自述：在 Avalanche 只待了约两周，因为要把步行速度绑到动画上，随后去做了《Minecraft》",
+      "description": "《Minecraft》作者 Markus「Notch」Persson 发帖称，自己唯一一次进入 3A 公司时，对方要求把步行速度同步到动画上，「这完全是反着来的，所以我辞职了」。对方问他是不是觉得自己比他们更会做游戏，他回「是」，「然后我做了 Minecraft」。采集时该帖 12.9 万赞、368.3 万曝光，是今天窗口内互动最高的游戏相关个人帖。他随后补充公司是 Avalanche Studios，大约两周就离开，该条 1.9 万赞、54.9 万曝光；另一条「不要玩 3A，外面还有真正的游戏」则有 2.6 万赞。X 新闻簇也在 11 月 19 日深夜跟进了这段经历。",
+      "links": [
+        {
+          "label": "Notch 原帖：然后我做了 Minecraft",
+          "url": "https://x.com/notch/status/2123263699016466748",
+          "stats": "12.9 万赞 / 6,711 转 / 847 评 / 553 引用 / 368.3 万曝光"
+        },
+        {
+          "label": "补充：是 Avalanche，大约两周",
+          "url": "https://x.com/notch/status/2123265022528725377",
+          "stats": "1.9 万赞 / 175 转 / 53 评 / 2 引用 / 54.9 万曝光"
+        },
+        {
+          "label": "Don't play AAA games",
+          "url": "https://x.com/notch/status/2123264089082220735",
+          "stats": "2.6 万赞 / 1,670 转 / 488 评 / 94 引用 / 34.0 万曝光"
+        },
+        {
+          "label": "X 新闻簇",
+          "url": "https://x.com/i/trending/2123443564193501370",
+          "stats": "X 新闻簇（约 2026-11-19 23:55 北京时间更新）"
+        }
+      ]
+    },
+    {
+      "title": "有人发现《GTA VI》里的瓶盖符合欧盟「盖子连在瓶子上」规定，细节帖成为发售日热图",
+      "description": "玩家 @eurofounder 晒出游戏里的矿泉水瓶：盖子拧开后仍连在瓶口，并配文「Nice attention to detail from Rockstar — bottle caps in GTA VI seem to be fully compliant with EU requirements」。采集时 1.6 万赞、76.1 万曝光。这正好对应欧盟 2024 年一次性塑料指令里「瓶盖不得脱落」的要求，发售日里最容易被截图传播的小细节之一，X 新闻簇也在今天早上跟进。",
+      "links": [
+        {
+          "label": "原帖：欧盟合规瓶盖",
+          "url": "https://x.com/eurofounder/status/2123379258143949101",
+          "stats": "1.6 万赞 / 619 转 / 144 评 / 150 引用 / 76.1 万曝光"
+        },
+        {
+          "label": "X 新闻簇",
+          "url": "https://x.com/i/trending/2123495160768000341",
+          "stats": "X 新闻簇（约 2026-11-20 06:29 北京时间更新）"
+        }
+      ]
+    },
+    {
+      "title": "Devolver 在《GTA VI》发售日推出《Volvy's Adventure: Reslimed》：60 帧、首日 PC、比一杯咖啡还便宜",
+      "description": "Devolver 官方发售帖写着「Your childhood favorite, re-released」「Stunning 60fps Gameplay! Day One PC Release! Costs less than a cup of coffee!」，采集时 1,933 赞、5.1 万曝光。Wario64 转帖称 Steam 上 25% 首发折扣后售价 3.74 美元，并配了一句「surely the biggest release today」，796 赞、9.0 万曝光。介绍里还提到用巨手清障、吃洋葱变成 Swolvy。这和昨天「删掉 GTA 预载给 Volvy 腾位置」是同一条宣传线的下一章：游戏真的上架了，而且专戳 30 帧、无 PC、高定价三个痛点。",
+      "links": [
+        {
+          "label": "Devolver：OUT NOW",
+          "url": "https://x.com/devolverdigital/status/2123467750693548407",
+          "stats": "1,933 赞 / 283 转 / 49 评 / 25 引用 / 5.1 万曝光"
+        },
+        {
+          "label": "Wario64：3.74 美元，今天最大发售？",
+          "url": "https://x.com/Wario64/status/2123472477997150594",
+          "stats": "796 赞 / 90 转 / 12 评 / 3 引用 / 9.0 万曝光"
+        },
+        {
+          "label": "X 新闻簇",
+          "url": "https://x.com/i/trending/2123517672910643601",
+          "stats": "X 新闻簇（约 2026-11-20 04:50 北京时间更新）"
+        }
+      ]
+    },
+    {
+      "title": "Wii 与《塞尔达传说：黄昏公主》迎来北美发售 20 周年",
+      "description": "2006 年 11 月 19 日，任天堂 Wii 在北美上市，同日还有《黄昏公主》和打包的《Wii Sports》。今天 X 新闻簇以此为题回顾体感操作和家庭客厅场景，约在北京时间 11 月 20 日 07:02 更新。采集时未见任天堂英美官方账号在窗口内发纪念帖，传播主要来自媒体和玩家回忆帖，单帖互动不算爆：法文纪念帖 278 赞、1.3 万曝光。节点本身清楚，体感挥拍也仍然是很好用的试玩钩子。",
+      "links": [
+        {
+          "label": "X 新闻簇：Wii 与黄昏公主满 20 年",
+          "url": "https://x.com/i/trending/2123117788852027850",
+          "stats": "X 新闻簇（约 2026-11-20 07:02 北京时间更新）"
+        },
+        {
+          "label": "法文纪念帖",
+          "url": "https://x.com/Kulturlesite_/status/2123489138196320317",
+          "stats": "278 赞 / 34 转 / 0 评 / 8 引用 / 1.3 万曝光"
+        },
+        {
+          "label": "20 年前的今天",
+          "url": "https://x.com/EpicLegendQuest/status/2123270038094586076",
+          "stats": "53 赞 / 19 转 / 3 评 / 2 引用 / 1,515 曝光"
+        }
+      ]
+    },
+    {
+      "title": "一句「男人在打游戏而不是盖房子」引出大量回复和现场照片",
+      "description": "@britsalterego 发帖 “Men are out here playing video games instead of building houses 🙄”，赞数不算顶（采集时 317），但有 965 条回复、299 次引用和 60.9 万曝光，X 新闻簇也跟进了这场争论。回复里有人晒刷墙、装修的照片，并配文 “We doin both fr？”；也有人反问「难道要在游戏里盖房子」。这是今天游戏文化向讨论里，最适合做成左右分屏假玩法的一条。",
+      "links": [
+        {
+          "label": "原帖",
+          "url": "https://x.com/britsalterego/status/2123286088592793754",
+          "stats": "317 赞 / 24 转 / 965 评 / 299 引用 / 60.9 万曝光"
+        },
+        {
+          "label": "X 新闻簇",
+          "url": "https://x.com/i/trending/2123482072404599078",
+          "stats": "X 新闻簇（约 2026-11-20 02:31 北京时间更新）"
+        }
+      ]
+    },
+    {
+      "title": "GameStop CEO 在《GTA VI》无盘发售当天，批评全面数字发行伤害玩家和零售",
+      "description": "IGN 转述 Ryan Cohen 对彭博的表态：行业转向纯数字已经伤害消费者，也伤害了 GameStop。采集时该帖 347 赞、5.1 万曝光。另一条引用他原话 “Unquestionably, the decision to move all digital has hurt consumers, and it’s also hurt GameStop” 的帖子有 757 赞。讨论焦点是盒装版往往只放下载码，不能转卖、出借或上架。《GTA VI》发售日把「盒子里没有盘」重新推到台前。",
+      "links": [
+        {
+          "label": "IGN 报道",
+          "url": "https://x.com/IGN/status/2123423806916039048",
+          "stats": "347 赞 / 51 转 / 34 评 / 11 引用 / 5.1 万曝光"
+        },
+        {
+          "label": "引述 Cohen 原话",
+          "url": "https://x.com/RinoTheBouncer/status/2123457552574775598",
+          "stats": "757 赞 / 162 转 / 42 评 / 5 引用 / 1.3 万曝光"
+        },
+        {
+          "label": "X 新闻簇",
+          "url": "https://x.com/i/trending/2123443567582429616",
+          "stats": "X 新闻簇（约 2026-11-20 06:30 北京时间更新）"
+        }
+      ]
+    },
+    {
+      "title": "《Crimson Desert》横扫韩国游戏大奖，却在 The Game Awards 几乎落空，Palworld 制作人公开抱不平",
+      "description": "据 X 新闻簇，珍珠深渊这作在 11 月 18 日的 2026 韩国游戏大奖上拿下包括大赏在内的八个奖项。今天传播更广的是反差：它在 The Game Awards 2026 只获得「最佳社区支持」一项提名。Palworld 发行负责人 John “Bucky” Buckley 对此表示失望，相关转述帖采集时 2,843 赞、3.4 万曝光。颁奖现场文化部长为 CEO 许镇永颁大赏的说明帖也在流传。",
+      "links": [
+        {
+          "label": "Palworld Bucky 对 TGA 提名不足感到失望",
+          "url": "https://x.com/Pirat_Nation/status/2123371709206048875",
+          "stats": "2,843 赞 / 162 转 / 69 评 / 9 引用 / 3.4 万曝光"
+        },
+        {
+          "label": "韩国游戏大奖现场",
+          "url": "https://x.com/SKY_UPz/status/2123400621600522570",
+          "stats": "289 赞 / 34 转 / 6 评 / 0 引用 / 3,448 曝光"
+        },
+        {
+          "label": "X 新闻簇",
+          "url": "https://x.com/i/trending/2123064557023461413",
+          "stats": "X 新闻簇（约 2026-11-20 02:18 北京时间更新）"
+        }
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "id": "1",
+      "name": "连盖拧瓶（Tethered Cap）",
+      "inspiration": {
+        "text": "有人发现《GTA VI》里的瓶盖拧开后仍连在瓶口，符合欧盟规定，该细节帖有 1.6 万赞、76.1 万曝光",
+        "url": "https://x.com/eurofounder/status/2123379258143949101"
+      },
+      "coreGameplay": "单指旋转拧开瓶盖，盖子始终连在圈上甩来甩去；要把瓶口对准嘴喝完，还不能被回弹的盖子打到。",
+      "adHook": "特写一只游戏里的矿泉水，大字写着「符合欧盟规定」。手指一拧，盖子没飞走，像拴着一根橡皮筋甩了回来。",
+      "failSuccessPoint": "拧太猛，盖子回弹砸到脸上，水洒一身，弹出「Littering fine」。对准喝完则盖子乖乖垂在瓶侧，盖上「Compliant」章。",
+      "difficulty": "低",
+      "whyFitUA": "发售日最容易截图的小细节，单一拧转动作三秒就能看懂，失败回弹很有喜剧感，竖屏假挑战几乎不用教学。"
+    },
+    {
+      "id": "2",
+      "name": "先走再画（Walk First）",
+      "inspiration": {
+        "text": "Notch 说 3A 公司要把步行速度绑到动画上，他觉得完全反了，辞职后做了 Minecraft，原帖 12.9 万赞、368.3 万曝光",
+        "url": "https://x.com/notch/status/2123263699016466748"
+      },
+      "coreGameplay": "滑动角色时先定移动速度，腿部动画必须随后跟上；如果让动画反过来锁死速度，人会在走廊里原地踏步，直到你把辞职信拖进人事办公室。",
+      "adHook": "会议室白板上写着 “Sync walk speed to the animation”。角色迈出第一步就原地打滑，旁边弹出一句 “Do you think you know better?”",
+      "failSuccessPoint": "被动画锁死会在地毯上无限循环走步，进度条写「两周后离职」。先把速度拉开再让动画跟上，走廊尽头裂开，变成方块草地，字幕：Then I made Minecraft。",
+      "difficulty": "低",
+      "whyFitUA": "今天互动最高的游戏个人帖，台词和动作一一对应，滑步加拖放辞职信都极简单，成功后的方块世界反转很适合做假 3A 广告。"
+    },
+    {
+      "id": "3",
+      "name": "咖啡价史莱姆（Coffee Slime）",
+      "inspiration": {
+        "text": "Devolver 在 GTA 发售日推出 Volvy’s Adventure: Reslimed，官宣 60 帧、首日 PC、比一杯咖啡便宜；Wario64 称折扣后 3.74 美元",
+        "url": "https://x.com/devolverdigital/status/2123467750693548407"
+      },
+      "coreGameplay": "把一杯咖啡和一盒 3.74 美元的史莱姆游戏放到天平上，买下后用巨手把障碍拖开，再点洋葱让 Volvy 膨胀成 Swolvy 冲线。",
+      "adHook": "左边是卡在 30 帧的开放世界广告牌，右边一杯冒热气的咖啡和一只绿色史莱姆，标语：「60fps。Day One PC。比咖啡还便宜。」",
+      "failSuccessPoint": "把钱递给广告牌，找零变成「请等待 PC 版」；买对史莱姆则巨手拍开路障，洋葱一口下去角色鼓成 Swolvy，以 60 帧弹过终点。",
+      "difficulty": "低",
+      "whyFitUA": "和当天最大发售形成价格、帧率、平台三重反差，天平选择加巨手拖拽都是现成钩子，制作量小、换皮容易。"
+    },
+    {
+      "id": "4",
+      "name": "挥杆二十（Wii Bowl）",
+      "inspiration": {
+        "text": "Wii 与《Wii Sports》《黄昏公主》迎来北美发售 20 周年，新闻簇今天仍在更新",
+        "url": "https://x.com/i/trending/2123117788852027850"
+      },
+      "coreGameplay": "按住屏幕向下挥，松开即投出保龄球；球瓶是 20 根周年蜡烛，要一次性全倒。",
+      "adHook": "白色主机和一只电视遥控器出现在客厅，字幕「20 years ago today」，遥控器一甩，蜡烛排成十瓶。",
+      "failSuccessPoint": "挥得太轻会滚进边沟，电视里传来熟悉的失败音效；全倒则蜡烛喷出彩带，遥控器变成狼形态的林克在客厅里跑了一圈。",
+      "difficulty": "低",
+      "whyFitUA": "周年节点清楚，挥、甩、投是最经典的 playable 动作，全家都能看懂，失败音效自带怀旧。"
+    },
+    {
+      "id": "5",
+      "name": "两边都要（Both Fr）",
+      "inspiration": {
+        "text": "「男人在打游戏而不是盖房子」引发 965 条回复和 299 次引用，有人回 “We doin both”",
+        "url": "https://x.com/britsalterego/status/2123286088592793754"
+      },
+      "coreGameplay": "屏幕左右分栏：左边把砖块拖到墙面上，右边点按消掉下落的游戏关卡；两边进度条都要在倒计时结束前填满。",
+      "adHook": "一张白眼表情配大字 “instead of building houses”，随即画面劈成两半：一边是未砌完的墙，一边是掌机。",
+      "failSuccessPoint": "只顾一边，另一边会塌房或 Game Over，弹出 🙄；两边同时完成，墙上刷出 “We doin both fr?” 并放烟花。",
+      "difficulty": "低",
+      "whyFitUA": "争议帖本身就是钩子，左右分屏是广告里极熟的假挑战结构，无暴力、易换皮，回复区的现场照片也能直接做素材。"
+    },
+    {
+      "id": "6",
+      "name": "三十帧回弹（Thirty Snap）",
+      "inspiration": {
+        "text": "《GTA VI》发售后讨论锁定 30 帧（含 PS5 Pro），X 新闻簇今天早上仍在更新；相关单帖互动一般，但槽点集中",
+        "url": "https://x.com/i/trending/2123410947125731454"
+      },
+      "coreGameplay": "把帧率滑条从 30 往 60 拖，松手会像橡皮筋一样弹回 30；要在回弹瞬间按住，让画面稳定在 30 才算过关。",
+      "adHook": "一台 PS5 Pro 旁边写着巨大的 “60”，手指刚碰上滑条，数字就抖回 30，旁白：「13 years for this。」",
+      "failSuccessPoint": "硬拉到 60，世界模拟过载，行人开始滑步，弹出 “CPU can’t push this world”。卡准 30 则画面稳住，盖上「Cinematic」章。",
+      "difficulty": "低",
+      "whyFitUA": "发售日最普遍的技术槽点，滑条回弹一眼能懂，失败反馈夸张，很适合做对比广告和「再试一次」循环。"
+    },
+    {
+      "id": "7",
+      "name": "盒中无盘（Code in a Box）",
+      "inspiration": {
+        "text": "GameStop CEO 在《GTA VI》无盘发售当天批评全面数字发行，IGN 报道帖 5.1 万曝光",
+        "url": "https://x.com/IGN/status/2123423806916039048"
+      },
+      "coreGameplay": "左右摇开游戏空盒，从里面倒出一张下载码，再把码拖进主机托盘；想找出一张光盘的人会一直倒出更多纸条。",
+      "adHook": "精装盒被撕开，里面没有光盘，只有一张小纸片。大字：「You should be able to lend it to a friend。」",
+      "failSuccessPoint": "把空盒塞进光驱会卡住并弹出「No disc」。成功把码拖进主机后，盒子轻轻叹了口气，货架上的二手区熄灯。",
+      "difficulty": "低",
+      "whyFitUA": "开盒、摇出、拖放都是单指动作，情绪来自「买到的不是盘」这个具体失望，适合做零售和收藏向素材。"
+    },
+    {
+      "id": "8",
+      "name": "三色摆盘（Margherita Flag）",
+      "inspiration": {
+        "text": "11 月 20 日是日本「披萨之日」，源自马尔盖丽塔王后生日；饼上的番茄、马苏里拉和罗勒正好是意大利国旗三色",
+        "url": "https://x.com/IIxkW5KDBx55879/status/2123433737451135290"
+      },
+      "coreGameplay": "把红番茄、白奶酪、绿罗勒拖到面饼上，摆成一面意大利国旗；摆乱了会变成难以下咽的杂饼。",
+      "adHook": "炉门打开，字幕「今日はピザの日」。一张空白面饼，三种配料从上方落下，旁边是王后的剪影。",
+      "failSuccessPoint": "颜色叠错会烤成一摊灰，厨师摇头。摆正三色并推进炉里，披萨鼓起，国旗在饼上展开，欢庆音效。",
+      "difficulty": "低",
+      "whyFitUA": "日历热点当天有效，拖放配料几乎零教学，三色对比非常适合竖屏前三秒，也方便换成别的节日食物皮。"
+    },
+    {
+      "id": "9",
+      "name": "毛毯回笼（Blanket Snap）",
+      "inspiration": {
+        "text": "日本趋势出现「毛布の日」（11/20，谐音「いい毛布」），大家分享「今天不想出被窝」",
+        "url": "https://x.com/gino3sho/status/2123525219738440191"
+      },
+      "coreGameplay": "按住把人从毛毯里往外拖，一松手就像橡皮筋弹回被窝；要在闹钟响满前，找准松手节奏让人坐起来。",
+      "adHook": "闹钟大响，一只手掀开被子，里面的人立刻卷回去，字幕「毛布から出たくない」。",
+      "failSuccessPoint": "拖太猛会连人带毯摔下床；卡点松手则人坐起穿衣，毯子自己叠好。失败就继续「再睡五分钟」。",
+      "difficulty": "低",
+      "whyFitUA": "拉拽回弹是买量里极熟的手感，冬日视觉暖和，规则一句话讲完，可快速换成猫咪、角色皮。"
+    },
+    {
+      "id": "10",
+      "name": "只留一格（One Nod）",
+      "inspiration": {
+        "text": "《Crimson Desert》在韩国游戏大奖横扫八项，却在 The Game Awards 几乎只拿到社区支持提名，转述帖 2,843 赞",
+        "url": "https://x.com/Pirat_Nation/status/2123371709206048875"
+      },
+      "coreGameplay": "把一座座奖杯拖进颁奖墙的空槽里；国产奖墙来者不拒，另一面墙却只留一个小小的「Community Support」格子，多塞就会掉下去。",
+      "adHook": "左边奖台堆满大赏奖杯，右边一块几乎空白的提名墙，只亮着一个小格子。旁白：「Too good, one nod。」",
+      "failSuccessPoint": "硬塞进 TGA 墙会摔碎并弹出 “didn’t pay for a category”。把大赏留在韩国奖墙、只把那一枚小提名放对，两边同时亮灯过关。",
+      "difficulty": "中",
+      "whyFitUA": "奖项反差一眼能看懂，拖放分拣和「格子不够」都很适合做讽刺型假玩法，但话题比瓶盖、Notch 更行业向。"
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "1",
+      "name": "连盖拧瓶（Tethered Cap）",
+      "reason": "发售日里最容易做成竖屏假玩法的细节：盖子拧开却甩不掉，原帖 1.6 万赞、76.1 万曝光。单一旋转动作，失败回弹非常喜剧，和昨天的评分、午夜开城完全错开。"
+    },
+    {
+      "id": "2",
+      "name": "先走再画（Walk First）",
+      "reason": "今天互动最高的游戏个人帖（12.9 万赞、368.3 万曝光），「速度先于动画」本身就是一条可玩规则，成功后跳进方块世界，很适合做假 3A 反转广告。"
+    },
+    {
+      "id": "3",
+      "name": "咖啡价史莱姆（Coffee Slime）",
+      "reason": "Devolver 把 60 帧、首日 PC、3.74 美元直接写在发售文案里，和当天最大作形成对照。天平比价加巨手清障，制作难度低，钩子硬。"
+    }
+  ],
+  "memes": [
+    {
+      "title": "Then I made Minecraft",
+      "description": "Notch 说自己在 3A 公司因为「步行速度要跟动画走」而辞职，对方问他是不是更会做游戏，他回 yes，「然后我做了 Minecraft」。采集时 12.9 万赞、368.3 万曝光，后续他还点名是 Avalanche、大约只待了两周。这句话已经可以单独当反应图用。",
+      "links": [
+        {
+          "label": "原帖",
+          "url": "https://x.com/notch/status/2123263699016466748",
+          "stats": "12.9 万赞 / 6,711 转 / 847 评 / 553 引用 / 368.3 万曝光"
+        },
+        {
+          "label": "补充：Avalanche，大约两周",
+          "url": "https://x.com/notch/status/2123265022528725377",
+          "stats": "1.9 万赞 / 175 转 / 53 评 / 2 引用 / 54.9 万曝光"
+        }
+      ],
+      "playableAngle": "让角色按你的滑动速度走，动画必须跟着赶；一旦被「先画后走」锁住，就在走廊原地踏步，直到辞职信扔进办公室、场景变成方块世界。"
+    },
+    {
+      "title": "欧盟合规瓶盖（GTA VI cap）",
+      "description": "发售日里一张《GTA VI》矿泉水截图火了：盖子拧开还连在瓶口，作者说这符合欧盟规定，「Vice City 至少有一部分监管到位」。1.6 万赞、76.1 万曝光，细节控和吐槽欧盟瓶盖的人同时在转发。",
+      "links": [
+        {
+          "label": "原帖",
+          "url": "https://x.com/eurofounder/status/2123379258143949101",
+          "stats": "1.6 万赞 / 619 转 / 144 评 / 150 引用 / 76.1 万曝光"
+        }
+      ],
+      "playableAngle": "拧瓶盖却甩不掉，盖子像拴着橡皮筋甩回来；要对准瓶口喝完，避免被盖子打脸。"
+    },
+    {
+      "title": "60 帧、首日 PC、比咖啡便宜",
+      "description": "Devolver 在《GTA VI》发售日给 Volvy 写的卖点几乎是对照表：60fps、Day One PC、比一杯咖啡便宜。Wario64 又补了一刀「surely the biggest release today」，折扣后 3.74 美元。不必点名竞品，对比已经成立。",
+      "links": [
+        {
+          "label": "Devolver 发售帖",
+          "url": "https://x.com/devolverdigital/status/2123467750693548407",
+          "stats": "1,933 赞 / 283 转 / 49 评 / 25 引用 / 5.1 万曝光"
+        },
+        {
+          "label": "Wario64：今天最大发售？",
+          "url": "https://x.com/Wario64/status/2123472477997150594",
+          "stats": "796 赞 / 90 转 / 12 评 / 3 引用 / 9.0 万曝光"
+        }
+      ],
+      "playableAngle": "天平一边放咖啡、一边放 3.74 美元的史莱姆游戏，买对后用巨手清障，旁边的大作广告牌卡在 30 帧。"
+    },
+    {
+      "title": "男人在打游戏而不是盖房子",
+      "description": "一条只有一句话加白眼的帖，赞数一般，却拉来 965 条回复、299 次引用和 60.9 万曝光。有人晒装修现场说两边都在做，有人回「我们在游戏里盖房子」。争论本身比观点更适合做分屏素材。",
+      "links": [
+        {
+          "label": "原帖",
+          "url": "https://x.com/britsalterego/status/2123286088592793754",
+          "stats": "317 赞 / 24 转 / 965 评 / 299 引用 / 60.9 万曝光"
+        }
+      ],
+      "playableAngle": "左右分屏，一边码砖一边打游戏，倒计时结束前两边都要完成，只顾一头就弹出白眼。"
+    },
+    {
+      "title": "披萨の日：马尔盖丽塔三色",
+      "description": "11 月 20 日是日本的「披萨之日」，源自意大利马尔盖丽塔王后的生日。饼上的番茄、马苏里拉和罗勒对应意大利国旗三色，这个解释帖采集时 382 赞、123 转。日本趋势里「披萨の日」和「マルゲリータ」同时在榜。",
+      "links": [
+        {
+          "label": "三色配料与王后生日",
+          "url": "https://x.com/IIxkW5KDBx55879/status/2123433737451135290",
+          "stats": "382 赞 / 123 转 / 0 评 / 6 引用 / 2,021 曝光"
+        },
+        {
+          "label": "今日是披萨之日",
+          "url": "https://x.com/BqJ0M7gxaH3461/status/2123521828459294885",
+          "stats": "243 赞 / 45 转 / 1 评 / 8 引用 / 3,513 曝光"
+        }
+      ],
+      "playableAngle": "把红白绿三种配料拖到面饼上摆成国旗，摆乱了会烤糊，摆正推进炉里就鼓起。"
+    },
+    {
+      "title": "毛布の日：不想出被窝",
+      "description": "11 月 20 日因为谐音「いい毛布」被称作毛布の日，也有人写成「いい毛皮の日」。时间线上是一批「今天不要离开毯子」的插画和角色图，单帖互动不大，但作为日本日历热点出现在趋势里（采集时约 2,032 则讨论）。",
+      "links": [
+        {
+          "label": "いい毛布の日",
+          "url": "https://x.com/gino3sho/status/2123525219738440191",
+          "stats": "122 赞 / 25 转 / 9 评 / 0 引用 / 1,003 曝光"
+        }
+      ],
+      "playableAngle": "按住把人从毛毯里往外拖，一松手就弹回被窝；要在闹钟响完前让人坐起来。"
+    },
+    {
+      "title": "辛辛那提动物园宣布 Fiona 去世",
+      "description": "北京时间 11 月 20 日凌晨，辛辛那提动物园官方宣布：知名河马 Fiona 在兽医多次抢救后仍未能度过医疗紧急情况。后续说明称，上周有一顶游客的帽子意外掉进活动场地并被误食。官帖采集时 7.8 万赞、430.2 万曝光、9,509 次引用，美国趋势里 Fiona、Cincinnati Zoo、Harambe 同时出现，有人拿十年前的 Harambe 作对比。这是今天传播最广的非游戏事件，这里只记录事实，不改编成玩法。",
+      "links": [
+        {
+          "label": "动物园官方讣告",
+          "url": "https://x.com/CincinnatiZoo/status/2123519903286341723",
+          "stats": "7.8 万赞 / 1.0 万转 / 4,269 评 / 9,509 引用 / 430.2 万曝光"
+        },
+        {
+          "label": "说明：帽子被误食",
+          "url": "https://x.com/CincinnatiZoo/status/2123519905773257091",
+          "stats": "1.1 万赞 / 284 转 / 116 评 / 49 引用 / 38.2 万曝光"
+        }
+      ],
+      "playableAngle": ""
+    }
+  ],
+  "notes": [
+    "数据采集时间为 2026-11-20 09:18 前后（北京时间），互动数字以当时接口返回为准，之后还会继续上涨。",
+    "所有帖子链接与互动数据均来自 X 公共只读接口的真实返回；新闻簇链接来自 search_news 的 x.com/i/trending/ URL。未编造帖子或数据。",
+    "昨日已覆盖《GTA VI》评分解禁、满分争论和按当地午夜滚动解锁，本期不再重复「满分盖章」「午夜开城」等选题，只写官宣开售之后新出现的细节、槽点和对照。",
+    "Notch 原帖发布于北京时间 11 月 19 日 11:54，晚于昨日 09:19 的采集窗口，故列入本期。",
+    "《GTA VI》首日销量在时间线上出现多组互不一致的第三方估算（例如 17M / 19M / 24M），且均为非官方数字、单帖互动偏低，本期不以具体销量数字作为热点条目。",
+    "30 帧锁定有新闻簇和讨论，但窗口内高互动原帖不多，相关选题已注明依据主要是新闻簇与散帖。",
+    "任天堂官方英美账号在窗口内未检索到 Wii 20 周年纪念帖，该条互动以新闻簇和玩家/媒体纪念帖为准。",
+    "Fiona 相关条目只做事实记录，不提供 playable 改编。",
+    "全球趋势里同时出现的政治辩论、体育名单和品牌话题标签（如 #CaraACara26、#ゴンチャ100万人フォロワー記念）未写入本期，因缺少可核对的高质量原帖或与选题无关。",
+    "截至采集时，公开仓库与站点最新一期仍为 2026-11-15。"
+  ]
+}

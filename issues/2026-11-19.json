@@ -1,0 +1,471 @@
+{
+  "date": "2026-11-19",
+  "dataWindow": "2026-11-18 09:19 至 2026-11-19 09:19（北京时间），约 24 小时",
+  "source": "Grok Bot 内置 X 公共只读接口（search_news、search_posts_all、get_trends_by_woeid、get_posts_by_ids）",
+  "memes": [
+    {
+      "title": "8 岁侄子加了 Discord（Cartoon only please）",
+      "description": "一条聊天截图成了今天互动最高的梗之一：作者说 8 岁侄子把自己加进了 Discord，「我真不知道该怎么跟他说话」。对话里大人还想聊《马达加斯加》，小孩直接要求「Cartoon only please」，并把这部电影说成小众，还配上让大人摸不着头脑的 Homestuck 头像。采集时原帖 6.6 万赞、374.7 万曝光；后续有人感叹「这孩子比我认识的大人还清醒」。",
+      "links": [
+        {
+          "label": "原帖：侄子把我加进 Discord",
+          "url": "https://x.com/fentyfaic/status/2122872688364626082",
+          "stats": "6.6 万赞 / 2,972 转 / 646 评 / 568 引用 / 374.7 万曝光"
+        },
+        {
+          "label": "这孩子比很多大人清醒",
+          "url": "https://x.com/nettspendcsgo/status/2122900858828705924",
+          "stats": "1,408 赞 / 58 转 / 6 评 / 0 引用 / 2.2 万曝光"
+        },
+        {
+          "label": "X 新闻簇",
+          "url": "https://x.com/i/trending/2122916502479237521",
+          "stats": "X 新闻簇（约 2026-11-19 00:13 北京时间更新）"
+        }
+      ],
+      "playableAngle": "对话框不断掉下话题卡片，只有卡通、动画相关的能拖进聊天；放进真人电影或正经作业，小孩会打出 Cartoon only please 并结束对话。"
+    },
+    {
+      "title": "HE WANNA PAY FULL PRICE（Bubu Mobile）",
+      "description": "SNL 小品《Bubu Mobile》里，两个多米尼加手机店员听到客人愿意原价付款，立刻又唱又跳大喊 “HE WANNA PAY FULL PRICE”“PAPI!!!!! that is the scenario of the best case!!!!”。今天一条「这简直就是现实里的社交平台」的转发视频被顶到 2.6 万赞、280.7 万曝光、653 次引用，原价结账的欢呼成了可轮番套用的反应梗。",
+      "links": [
+        {
+          "label": "这就是现实里的社交平台",
+          "url": "https://x.com/SmithTheIInd/status/2123045844522049726",
+          "stats": "2.6 万赞 / 1,914 转 / 104 评 / 653 引用 / 280.7 万曝光"
+        },
+        {
+          "label": "直接喊出全价口号",
+          "url": "https://x.com/F41RYTA1L/status/2122887000558641245",
+          "stats": "59 赞 / 1 评 / 1,051 曝光"
+        },
+        {
+          "label": "X 新闻簇",
+          "url": "https://x.com/i/trending/2122890303698809011",
+          "stats": "X 新闻簇（约 2026-11-19 09:09 北京时间更新）"
+        }
+      ],
+      "playableAngle": "结账页上优惠券和「全价付款」并排出现。点全价，店员立刻起跳狂欢；手滑用了折扣，店里灯光熄灭、音乐戛然而止。"
+    },
+    {
+      "title": "死锁果蝇离场",
+      "description": "GTA 6 发售前夜，Deadlock 玩家 @M1das_OW2 写下一句「等这帮果蝇都飞去玩 GTA 6，Deadlock 会好玩太多了」。采集时 2.1 万赞、23.6 万曝光，和当天大量角色画、模组分享叠在一起，把「大作开售日，小众服终于清静」写成了视觉倒计时。原帖发于北京时间 11 月 18 日凌晨 3:46，略早于本期正式窗口，但新闻簇和画师帖在窗口内持续发酵。",
+      "links": [
+        {
+          "label": "果蝇都去玩 GTA 6 了",
+          "url": "https://x.com/M1das_OW2/status/2122778306353487996",
+          "stats": "2.1 万赞 / 1,214 转 / 85 评 / 29 引用 / 23.6 万曝光"
+        },
+        {
+          "label": "Deadlock 角色图分享",
+          "url": "https://x.com/idioluck/status/2122809878599344424",
+          "stats": "1.2 万赞 / 29 评 / 10 引用 / 5.7 万曝光"
+        },
+        {
+          "label": "X 新闻簇",
+          "url": "https://x.com/i/trending/2122839068560286195",
+          "stats": "X 新闻簇（约 2026-11-18 17:14 北京时间更新）"
+        }
+      ],
+      "playableAngle": "对着手游对局狂拍果蝇，拍干净后画面瞬间变清、击杀变顺；漏掉最后一只，它会钻进 GTA 6 的午夜倒计时里把你的匹配卷走。"
+    },
+    {
+      "title": "10 分不是零缺点",
+      "description": "GTA VI 拿到一串 10/10 和 Metacritic 99 后，有人追问「指出了问题凭什么还打满分」。Paul Tassi 回了一句 “A 10 is not a game with zero flaws, give me a break”，采集时 7,938 赞、58.1 万曝光，还引来 1,028 条评论。满分不再代表毫无瑕疵，而成了「杰作也可以带伤」的争论梗。",
+      "links": [
+        {
+          "label": "A 10 is not a game with zero flaws",
+          "url": "https://x.com/PaulTassi/status/2123125252343415087",
+          "stats": "7,938 赞 / 226 转 / 1,028 评 / 388 引用 / 58.1 万曝光"
+        },
+        {
+          "label": "指出问题却打 10 分，有点奇怪",
+          "url": "https://x.com/kiwitalkz/status/2123124459582439610",
+          "stats": "960 赞 / 147 评 / 23 引用 / 13.9 万曝光"
+        }
+      ],
+      "playableAngle": "把「10/10」章往游戏封面上盖，一边还要拍掉冒出来的小 bug。盖实了会喷彩带；若你把分数拖到 9.9，横幅会改成「这就不是杰作了」。"
+    },
+    {
+      "title": "nginx 未登录就能被打？日本热搜上的补丁焦虑",
+      "description": "日本时间 11 月 19 日 0 时过后，nginx 被披露存在未认证即可远程执行代码的高危漏洞，#nginx 和「引擎エックス」同时登上日本趋势。安全账号呼吁立刻更新；Wiz 等机构公开了 CVE。另一边又有人泼冷水：要打出这个 RCE，可能得先灌进 128GB 的 HTTP/2 流量。恐慌和「没那么容易」两套说法一起传播。",
+      "links": [
+        {
+          "label": "JPCERT 时段提醒（日文汇总）",
+          "url": "https://x.com/cyber_forecast/status/2123084867252748401",
+          "stats": "3,053 赞 / 1,857 转 / 21 评 / 340 引用 / 42.3 万曝光"
+        },
+        {
+          "label": "nginx2root 披露",
+          "url": "https://x.com/brian_pak/status/2123071121553854545",
+          "stats": "2,711 赞 / 642 转 / 76 评 / 210 引用 / 51.2 万曝光"
+        },
+        {
+          "label": "可能需要 128GB 流量才能打出",
+          "url": "https://x.com/Laughing_Mantis/status/2123146699396858260",
+          "stats": "2,453 赞 / 189 转 / 39 评 / 23 引用 / 9.2 万曝光"
+        },
+        {
+          "label": "X 新闻簇",
+          "url": "https://x.com/i/trending/2123079806816268319",
+          "stats": "X 新闻簇（约 2026-11-19 07:18 北京时间更新）"
+        }
+      ],
+      "playableAngle": "倒计时结束前，把补丁包拖到正在闪红的服务器上并重启。拖慢了站点掉线；补准时绿灯亮起。不要做成攻击演示，只做「赶在掉线前打补丁」。"
+    },
+    {
+      "title": "#水見式：日本趋势上的猎人念能力测验",
+      "description": "日本趋势同时出现「#水見式」和「念の強さ」。用户套用同一套模板：把叶子放进水杯，再公布自己是强化、放出、操作还是特质系，并附上一个百分比的「念之强度」。单帖赞数普遍很低，这是一轮跟风格式浪潮，而不是某一条被顶到爆的原帖。",
+      "links": [
+        {
+          "label": "日本趋势：水見式",
+          "url": "https://x.com/search?q=%23%E6%B0%B0%E8%A6%8B%E5%BC%8F",
+          "stats": "get_trends_by_woeid（日本）榜上标签，采集时未见单帖过千赞"
+        },
+        {
+          "label": "日本趋势：念の強さ",
+          "url": "https://x.com/search?q=%E5%BF%B5%E3%81%AE%E5%BC%B7%E3%81%95",
+          "stats": "get_trends_by_woeid（日本 / 全球）榜上关键词"
+        },
+        {
+          "label": "模板示例（低互动）",
+          "url": "https://x.com/kirinono123/status/2123223354878710170",
+          "stats": "3 赞 / 60 曝光（格式样本，非爆款）"
+        }
+      ],
+      "playableAngle": "把一片叶子轻轻放入玻璃杯，按住不要晃。水面变色、上涨或打旋，会打出你的「系别」和强度百分比；手抖把水洒了就测验失败。素材避免直接使用《猎人》官方立绘。"
+    },
+    {
+      "title": "Pinterest How It Sees Me",
+      "description": "新的四格自拍格式在传播：打开 Pinterest，分别搜角色、动物、歌词、天气（也有人改成公仔、穿搭、金句），把第一张结果拼成「算法眼里的我」，并点名朋友跟做。今天有专门的新闻簇，但单帖互动还不大，更像刚起量的跟风模板，而不是已经爆开的单条。",
+      "links": [
+        {
+          "label": "四格模板示例",
+          "url": "https://x.com/itohosoi/status/2123074239876260333",
+          "stats": "38 赞 / 1 转 / 3 评 / 16 引用 / 2,071 曝光"
+        },
+        {
+          "label": "另一条跟做",
+          "url": "https://x.com/lunelia/status/2123168748609667184",
+          "stats": "36 赞 / 1 评 / 12 引用 / 1,973 曝光"
+        },
+        {
+          "label": "X 新闻簇",
+          "url": "https://x.com/i/trending/2123189241567916082",
+          "stats": "X 新闻簇（约 2026-11-19 07:06 北京时间更新）"
+        }
+      ],
+      "playableAngle": "四格空框依次落下卡片，把角色、动物、歌词、天气拖进对应格。拼对会生成一张「算法眼里的我」海报；放错格，拼贴会崩成无关联的乱图。"
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "6",
+      "name": "全价结账（Full Price）",
+      "reason": "今天最容易做成竖屏假玩法的梗：原价按钮一按，店员就爆跳欢呼。和常见的「折扣逼单」广告正好相反，三秒钩子极硬，制作难度也低。"
+    },
+    {
+      "id": "3",
+      "name": "先到就赢（Excuse My Bus）",
+      "reason": "纽约市长亲测学生作品的帖子有 3.4 万赞、80 万曝光，主题还是「赶路、找借口、躲开延误」。无暴力、易换皮，又正好踩在 GTA 6 发售日的对照上，很适合独立开发者做 playable。"
+    },
+    {
+      "id": "1",
+      "name": "满分盖章（Perfect Ten）",
+      "reason": "IGN、Metacritic 的官方评分帖都在几十万到上百万曝光，同时「10 分不是零缺点」正在评论区打架。盖章+拍虫是单一操作，发售日话题不用解释。"
+    }
+  ],
+  "hotTopics": [
+    {
+      "title": "《GTA VI》评分解禁：Metacritic 99 并列史高，IGN 给出 10/10，同时引爆「满分也能有缺点」争论",
+      "description": "北京时间 11 月 18 日晚，媒体评分集中出炉。IGN 主评帖称自己「没准备好它比预想中还要丰富」，采集时 5.1 万赞、174.1 万曝光；另一条点评直接写「这是我们玩过最震撼的电子游戏」。Metacritic 在计入前 164 则评论后给出 99，并标为 Must-Play，采集时 7,311 赞、48.1 万曝光。汇总帖还列出 GameSpot、VGC、Game Informer 等一串 10/10，认为它与《时之笛》并列站上史高。随之而来的是「既然写出了问题，为什么还打 10 分」的讨论，Paul Tassi 回了一句「10 分不是零缺点」，该帖 7,938 赞、58.1 万曝光。全球和美国趋势里，GTA 6、GTA VI、Lucia、Vice City、Rockstar 同时在榜。",
+      "links": [
+        {
+          "label": "IGN 主评",
+          "url": "https://x.com/IGN/status/2123009683644469281",
+          "stats": "5.1 万赞 / 4,763 转 / 1,083 评 / 872 引用 / 174.1 万曝光"
+        },
+        {
+          "label": "IGN：玩过最震撼的游戏",
+          "url": "https://x.com/IGN/status/2123009270425756056",
+          "stats": "1.5 万赞 / 941 转 / 513 评 / 240 引用 / 72.9 万曝光"
+        },
+        {
+          "label": "Metacritic：164 则评论后 99 分",
+          "url": "https://x.com/metacritic/status/2123026598316347463",
+          "stats": "7,311 赞 / 768 转 / 166 评 / 173 引用 / 48.1 万曝光"
+        },
+        {
+          "label": "评分汇总（99 并列史高）",
+          "url": "https://x.com/Pirat_Nation/status/2123013255064879609",
+          "stats": "2,734 赞 / 215 转 / 757 评 / 190 引用 / 26.0 万曝光"
+        },
+        {
+          "label": "Paul Tassi：10 分不是零缺点",
+          "url": "https://x.com/PaulTassi/status/2123125252343415087",
+          "stats": "7,938 赞 / 226 转 / 1,028 评 / 388 引用 / 58.1 万曝光"
+        },
+        {
+          "label": "X 新闻簇",
+          "url": "https://x.com/i/trending/2123220311948865859",
+          "stats": "X 新闻簇（约 2026-11-19 09:09 北京时间更新）"
+        }
+      ]
+    },
+    {
+      "title": "《GTA VI》发售日：按当地午夜滚动解锁，先在新西兰开玩，主机独占、暂无 PC 版",
+      "description": "游戏于 2026 年 11 月 19 日在 PlayStation 5 与 Xbox Series X|S 上按当地午夜依次解锁，新西兰最先开玩，随后澳大利亚、日本、韩国、印度等地接力；美国东岸仍要等到当地午夜。没有同期 PC 版，是今天讨论里反复出现的前提。时间线上最能带动互动的不是官方开服贴，而是一句直球：「BE HONEST，你到底买不买 GTA VI？」该帖赞数不算爆，却有 2,155 条回复。全球与美国趋势里 GTA 6 / GTA VI 持续占位。Rockstar 同时发了迈阿密庆典场次，作为发售日线下活动。",
+      "links": [
+        {
+          "label": "BE HONEST，你买不买？",
+          "url": "https://x.com/pureMetatron/status/2123117474132656402",
+          "stats": "957 赞 / 24 转 / 2,155 评 / 33 引用 / 5.0 万曝光"
+        },
+        {
+          "label": "Rockstar：迈阿密庆典场次",
+          "url": "https://x.com/RockstarGames/status/2123068976045453338",
+          "stats": "2.0 万赞 / 1,514 转 / 859 评 / 158 引用 / 124.0 万曝光"
+        },
+        {
+          "label": "X 新闻簇（发售日分化）",
+          "url": "https://x.com/i/trending/2123209700770807898",
+          "stats": "X 新闻簇（约 2026-11-19 08:28 北京时间更新）"
+        }
+      ]
+    },
+    {
+      "title": "纽约市长宣布首届学生 Game Jam 获奖：「比 GTA 6 先有赢家」，前三名都没用 AI",
+      "description": "纽约市长账号发帖：这个周末 150 名学生分成 30 支队伍，用 24 小时做原创游戏，市长亲自试玩前三并选出赢家，还补了一句 “We got an NYC Game Jam winner before GTA 6.” 采集时 3.4 万赞、3,080 转、80.0 万曝光。帖中称纽约游戏产业支撑 7,900 个岗位，多数在小型和独立工作室，并给出试玩入口 nyc.gov/gamejam。随后有人确认「前三名全部零 AI」，该回复 1.0 万赞、18.5 万曝光。X 新闻簇把主题概括为「Get There Already」的城市交通，并提到一等奖是公交主题的 Excuse My Bus。",
+      "links": [
+        {
+          "label": "纽约市长宣布获奖",
+          "url": "https://x.com/NYCMayor/status/2123068878846623932",
+          "stats": "3.4 万赞 / 3,080 转 / 438 评 / 222 引用 / 80.0 万曝光"
+        },
+        {
+          "label": "前三名都没用 AI",
+          "url": "https://x.com/isitslopcode/status/2123158661816098875",
+          "stats": "1.0 万赞 / 605 转 / 13 评 / 3 引用 / 18.5 万曝光"
+        },
+        {
+          "label": "X 新闻簇",
+          "url": "https://x.com/i/trending/2122712181758115888",
+          "stats": "X 新闻簇（约 2026-11-19 05:24 北京时间更新）"
+        }
+      ]
+    },
+    {
+      "title": "《明日方舟：终末地》获 Google Play 2026 最佳游戏与最佳剧情，并发放 3,000 Oroberyl",
+      "description": "官方账号先在多个地区宣布拿下 Google Play Best of 2026 的 Best Game 与 Best Story，采集时 8,456 赞、14.7 万曝光；晚些的感谢帖补充，它还入围 The Game Awards 最佳移动游戏和 App Store 的 iPad Game of the Year，并将于北京时间 11 月 19 日 0 点起，向符合条件的玩家发放 3,000 Oroberyl，邮件有效期 30 天。感谢帖采集时 1.3 万赞、21.6 万曝光。",
+      "links": [
+        {
+          "label": "官方感谢帖（奖项+发放说明）",
+          "url": "https://x.com/AKEndfield/status/2123066392627011667",
+          "stats": "1.3 万赞 / 1,434 转 / 322 评 / 276 引用 / 21.6 万曝光"
+        },
+        {
+          "label": "官方获奖宣布",
+          "url": "https://x.com/AKEndfield/status/2122887535655301168",
+          "stats": "8,456 赞 / 1,032 转 / 188 评 / 97 引用 / 14.7 万曝光"
+        },
+        {
+          "label": "X 新闻簇",
+          "url": "https://x.com/i/trending/2122746521821286831",
+          "stats": "X 新闻簇（约 2026-11-19 01:54 北京时间更新）"
+        }
+      ]
+    },
+    {
+      "title": "GameCube 迎来北美发售 25 周年，紫方块和提手再次刷屏",
+      "description": "2001 年 11 月 18 日，任天堂 GameCube 在北美上市。今天纪念账号、复古媒体和玩家集中发当年开箱、主机特写和《路易吉洋馆》等首发作截图。@25YearsAgoLive 的纪念视频 2,334 赞、5.6 万曝光；@eStarland 的紫心周年图 2,253 赞、501 转。新闻簇回顾了当年 199 美元的定价、靛青/黑色机身，以及全球约 2,174 万台销量。",
+      "links": [
+        {
+          "label": "25 年前的今天：北美上市",
+          "url": "https://x.com/25YearsAgoLive/status/2123099222832529490",
+          "stats": "2,334 赞 / 238 转 / 37 评 / 22 引用 / 5.6 万曝光"
+        },
+        {
+          "label": "紫心周年图",
+          "url": "https://x.com/eStarland/status/2123098923401085279",
+          "stats": "2,253 赞 / 501 转 / 27 评 / 44 引用 / 3.0 万曝光"
+        },
+        {
+          "label": "On This Day 纪念",
+          "url": "https://x.com/OnThisDayGaming/status/2123061223444930711",
+          "stats": "1,074 赞 / 302 转 / 14 评 / 34 引用 / 2.0 万曝光"
+        },
+        {
+          "label": "X 新闻簇",
+          "url": "https://x.com/i/trending/2123107524064743453",
+          "stats": "X 新闻簇（约 2026-11-19 07:06 北京时间更新）"
+        }
+      ]
+    },
+    {
+      "title": "Deadlock 玩家扎堆发画和模组，并调侃「等果蝇都去玩 GTA 6，这游戏就清静了」",
+      "description": "在 GTA 6 评分解禁和开售倒计时里，仍处邀请测试的 Valve 新作 Deadlock 出现一波反向热闹：有人发英雄图和模组，有人把即将流失的玩家比作果蝇。@M1das_OW2 那句 “deadlock gonna feel sooooo good to play when all the fruit flies leave to play GTA6” 是这波里最响的一枪（2.1 万赞）。原帖略早于本期窗口，但讨论和同主题新闻簇都在窗口内继续。",
+      "links": [
+        {
+          "label": "果蝇都去玩 GTA 6 了",
+          "url": "https://x.com/M1das_OW2/status/2122778306353487996",
+          "stats": "2.1 万赞 / 1,214 转 / 85 评 / 29 引用 / 23.6 万曝光"
+        },
+        {
+          "label": "角色图分享",
+          "url": "https://x.com/idioluck/status/2122809878599344424",
+          "stats": "1.2 万赞 / 29 评 / 10 引用 / 5.7 万曝光"
+        },
+        {
+          "label": "X 新闻簇",
+          "url": "https://x.com/i/trending/2122839068560286195",
+          "stats": "X 新闻簇（约 2026-11-18 17:14 北京时间更新）"
+        }
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "id": "1",
+      "name": "满分盖章（Perfect Ten）",
+      "inspiration": {
+        "text": "GTA VI 拿下 10/10 与 Metacritic 99，同时有人追问「指出了缺点凭什么还打满分」",
+        "url": "https://x.com/PaulTassi/status/2123125252343415087"
+      },
+      "coreGameplay": "按住一枚巨大的 10/10 印章盖向游戏封面，同时点掉旁边冒出来的小裂纹和 bug；盖实才算满分杰作。",
+      "adHook": "封面正中是闪金的「10/10」，旁边弹出一排「有读盘卡顿」「任务不能重玩」的小标签，大字写着「10 分不是零缺点」。",
+      "failSuccessPoint": "漏掉的裂纹会把分数拽到 9.9，横幅改成「那就不是杰作了」；全部拍掉并盖实，喷出 Metacritic 99 的彩带。",
+      "difficulty": "低",
+      "whyFitUA": "发售日人人都在看分数，盖章是最熟的单一动作，争议本身就是前三秒台词，竖屏假挑战很好做。"
+    },
+    {
+      "id": "2",
+      "name": "午夜开城（Midnight Unlock）",
+      "inspiration": {
+        "text": "GTA VI 按当地午夜滚动解锁，新西兰已开玩，其余时区还在盯着倒计时",
+        "url": "https://x.com/i/trending/2123209700770807898"
+      },
+      "coreGameplay": "转动地球找到自己的城市，指针指向 00:00 的瞬间按下解锁；可连闯多个时区，看谁先进入莱奥尼达。",
+      "adHook": "紫色午夜的地球仪上，奥克兰已经亮起「OUT NOW」，你的城市还停在 23:59:57。",
+      "failSuccessPoint": "提前按下会弹回「还是 11 月 18 日」；卡点成功则大门掀开，一辆车冲进夜色里。错过零点要再等一圈。",
+      "difficulty": "低",
+      "whyFitUA": "发售日最直观的集体焦虑，倒计时和地图点亮都是现成视觉，规则一句话就能讲完。"
+    },
+    {
+      "id": "3",
+      "name": "先到就赢（Excuse My Bus）",
+      "inspiration": {
+        "text": "纽约市长宣布学生 Game Jam 获奖，并说「比 GTA 6 先有赢家」",
+        "url": "https://x.com/NYCMayor/status/2123068878846623932"
+      },
+      "coreGameplay": "左右滑动让角色挤上延误的公交和地铁，沿路点出「Excuse My Bus」的借口卡片，在倒计时内赶到终点。",
+      "adHook": "市长奖杯和 GTA 6 午夜倒计时并排出现，大字写着「我们比 GTA 6 先决出赢家」。",
+      "failSuccessPoint": "被关在车门外或选错借口，就会迟到并显示「Get There Already」；准时到达则升上领奖台，旁边标注「零 AI」。",
+      "difficulty": "低",
+      "whyFitUA": "官方帖互动高，交通躲避是买量里最熟的品类，无暴力、学生自制的反差也很适合独立游戏素材。"
+    },
+    {
+      "id": "4",
+      "name": "果蝇离场（Fruit Fly Exit）",
+      "inspiration": {
+        "text": "Deadlock 玩家说，等果蝇都飞去玩 GTA 6，这游戏会好玩太多",
+        "url": "https://x.com/M1das_OW2/status/2122778306353487996"
+      },
+      "coreGameplay": "在对局里快速点拍或滑动拍走果蝇；把它们拍进旁边的 GTA 6 午夜大门，场地就会清静下来。",
+      "adHook": "第一人称对局里飞满果蝇，右侧大门写着 GTA 6，大字是 “feel sooooo good when they leave”。",
+      "failSuccessPoint": "拍干净后击杀变得顺畅，结算闪出「服务器清静了」；漏掉的果蝇会把你一起卷进大门，对局直接空号。",
+      "difficulty": "低",
+      "whyFitUA": "句子本身就是钩子，拍虫和清场反馈都短平快，还能顺手蹭上发售日流量。"
+    },
+    {
+      "id": "5",
+      "name": "紫色提手（Cube Handle）",
+      "inspiration": {
+        "text": "GameCube 北美发售 25 周年，紫方块和顶部提手被再次摆上时间线",
+        "url": "https://x.com/25YearsAgoLive/status/2123099222832529490"
+      },
+      "coreGameplay": "抓住紫色方块顶部的提手，把它稳稳放到电视柜上，再把插头推进去开机。",
+      "adHook": "一只手提着发亮的紫方块走进 2001 年的客厅，旁边价签写着 199 美元，电视上闪着《路易吉洋馆》的影子。",
+      "failSuccessPoint": "没抓准提手，方块会摔出一行光盘；放稳并开机，就打出 25 周年的启动动画。",
+      "difficulty": "低",
+      "whyFitUA": "外形辨识度极高，拖放提手是单一动作，怀旧和发售日的「新老主机对照」都好做皮肤。"
+    },
+    {
+      "id": "6",
+      "name": "全价结账（Full Price）",
+      "inspiration": {
+        "text": "SNL《Bubu Mobile》里客人愿意原价付款，店员高喊 HE WANNA PAY FULL PRICE",
+        "url": "https://x.com/SmithTheIInd/status/2123045844522049726"
+      },
+      "coreGameplay": "在结账页点「全价付款」，不要去碰满屏飞来的折扣券；点对了，两位店员会按节拍跳起庆祝。",
+      "adHook": "手机店柜台前大字只写一句话：HE WANNA PAY FULL PRICE。旁边的 50% OFF 券正在晃。",
+      "failSuccessPoint": "坚持全价，店员欢呼 “PAPI!!!!! that is the scenario of the best case!!!!”；手滑点了折扣，灯光熄灭、音乐停止。",
+      "difficulty": "低",
+      "whyFitUA": "和买量广告里常见的折扣话术正好相反，口号可循环、舞蹈反馈强，三秒就能看懂。"
+    },
+    {
+      "id": "7",
+      "name": "卡通通行证（Cartoon Only）",
+      "inspiration": {
+        "text": "8 岁侄子把大人加进 Discord，并要求 Cartoon only please",
+        "url": "https://x.com/fentyfaic/status/2122872688364626082"
+      },
+      "coreGameplay": "把掉下来的话题气泡拖进对话框：只有卡通、动画能通过；真人电影、加班和正经功课会被拒。",
+      "adHook": "聊天窗口里小孩打出红色大字 Cartoon only please，对面大人还拿着《马达加斯加》的封面发呆。",
+      "failSuccessPoint": "连续放对三张卡通卡片，对话继续并打出一串贴纸；放错一次，小孩已读不回，聊天直接关闭。",
+      "difficulty": "低",
+      "whyFitUA": "今天互动最高的梗之一，左右拖放就能玩，亲子聊天的反差很适合做竖屏假对话。"
+    },
+    {
+      "id": "8",
+      "name": "看我四宫（Sees Me）",
+      "inspiration": {
+        "text": "Pinterest「How It Sees Me」四格跟风：角色、动物、歌词、天气",
+        "url": "https://x.com/itohosoi/status/2123074239876260333"
+      },
+      "coreGameplay": "四格空框依次亮起，把对应类别的图片拖进去，拼成「算法眼里的我」。",
+      "adHook": "空白四宫格上方写着 How Pinterest Sees Me，第一张角色卡已经在往下落。",
+      "failSuccessPoint": "四格都放对，生成一张可分享的海报；放错类别，拼贴会扭曲成完全不相关的乱图。",
+      "difficulty": "低",
+      "whyFitUA": "模板正在传播，分类拖放极容易上手，也方便按热点换皮出多组素材。"
+    },
+    {
+      "id": "9",
+      "name": "水见占卜（Nen Glass）",
+      "inspiration": {
+        "text": "日本趋势出现 #水見式 与「念の強さ」，用户扎堆用水杯测验自己的系别",
+        "url": "https://x.com/search?q=%23%E6%B0%B0%E8%A6%8B%E5%BC%8F"
+      },
+      "coreGameplay": "把一片叶子放入水杯后按住别晃，根据水面上涨、变色或打旋，揭晓你的系别和强度百分比。",
+      "adHook": "一只玻璃杯、一片叶子、一行大字「你的念有多强？」，水面开始微微颤动。",
+      "failSuccessPoint": "稳住到结果出现，会打出系别印章和百分比；中途手抖把水洒了，测验失败，只能重来。",
+      "difficulty": "低",
+      "whyFitUA": "仪式感强、规则一眼能懂，适合做成分享型小测验；注意用原创杯叶视觉，不要直接搬官方角色。"
+    },
+    {
+      "id": "10",
+      "name": "紧急补丁（Patch Now）",
+      "inspiration": {
+        "text": "nginx 高危漏洞登上日本热搜，有人催更新，也有人说利用条件其实很苛刻",
+        "url": "https://x.com/cyber_forecast/status/2123084867252748401"
+      },
+      "coreGameplay": "在服务器变红之前，把补丁包拖到机箱上并点重启；不涉及任何攻击步骤，只做防护倒计时。",
+      "adHook": "机房警报闪红，屏幕只写「打补丁，现在」。旁边有人举着「其实要 128GB 流量」的冷水牌。",
+      "failSuccessPoint": "补丁拖到位并重启，绿灯亮起、站点恢复；拖慢了就会黑屏显示站点不可用，但不会展示任何利用过程。",
+      "difficulty": "低",
+      "whyFitUA": "今天技术圈最高频的焦虑之一，拖放更新条非常好懂；做成「救站点」而不是「攻站点」，也更适合投放。"
+    }
+  ],
+  "notes": [
+    "数据采集时间为 2026-11-19 09:19 前后（北京时间），互动数字以当时接口返回为准，之后还会继续上涨。",
+    "所有帖子链接与互动数据均来自 X 公共只读接口的真实返回；新闻簇链接来自 search_news 的 x.com/i/trending/ URL。未编造帖子或数据。",
+    "get_posts_by_ids 返回的转发字段为 repost_count，search_posts_all 返回为 retweet_count，正刊统一记为「转」。",
+    "全球与美国趋势（get_trends_by_woeid）中同时出现 GTA 6、GTA VI、Lucia、Vice City、Rockstar；日本趋势另有 #水見式、念の強さ、nginx / 引擎エックス、世界トイレの日等。体育和综艺标签未写入正刊。",
+    "Deadlock「果蝇」原帖发布于北京时间 2026-11-18 03:46，略早于本期 09:19 起的窗口；因发售日仍在传播，且新闻簇在窗口内更新，故收入并在条目中标明时间。",
+    "NYC Game Jam 获奖游戏的具体名称（如 Excuse My Bus）来自 X 新闻簇综述，市长原帖正文只宣布亲自试玩前三并选出赢家，未点名作品，故在热点里写明出处。",
+    "《终末地》3,000 Oroberyl 的发放时间和条件来自官方感谢帖全文（note_tweet），不是二次转述。",
+    "#水見式 为格式跟风：日本趋势上榜，但检索到的单帖互动很低，正刊不以爆款数字来写，只作为趋势浪潮记录。",
+    "Pinterest「How It Sees Me」同样是模板跟风，单帖赞数有限，已在热梗里如实写出。",
+    "已避开近几日用过的选题与梗，包括腾位置、未发先提、晃酒液、确认露西亚、22 年预载、独立五格、展翅装酷、里奥尼达天气预报、Steam 审核排队、年度最佳六强提名玩法等。今天的新切口是正式开售、媒体评分和发售日对照。",
+    "仓库截至采集时仍只有 2026-11-15 及更早期刊；2026-11-16 至 2026-11-18 尚未上线，本期按本地往期去重。"
+  ]
+}
