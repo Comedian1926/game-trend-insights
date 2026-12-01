@@ -1,0 +1,371 @@
+{
+  "date": "2026-11-16",
+  "dataWindow": "2026-11-15 09:20 至 2026-11-16 09:20（北京时间），约 24 小时",
+  "source": "Grok Bot 内置 X 公共只读接口（search_news、search_posts_all、get_trends_by_woeid、get_posts_by_ids）",
+  "memes": [
+    {
+      "title": "空钱包猫（Broke Cat）",
+      "description": "一只虎斑猫捧着空钱包、伸出另一只爪子向你乞讨，表情又穷又委屈。原帖只有一张循环短视频、没有配文，11 月 14 日白天发出后狂飙到 40 万赞、1,437 万曝光，到今天仍是信息流里的「没钱了」通用表情包，节日刚过、加密货币行情也不稳，谁都觉得这就是自己。",
+      "links": [
+        {
+          "label": "原帖（11/14，今日仍在刷屏）",
+          "url": "https://x.com/catincrisis__/status/2121548192168780224",
+          "stats": "40.3 万赞 / 3.4 万转 / 830 评 / 1,595 引用 / 1,437 万曝光"
+        }
+      ],
+      "playableAngle": "前 3 秒就是猫把空钱包递到镜头前：点一下往里丢硬币，钱包鼓起来它点头；钱掉出去或被账单吸走，它更委屈地再伸爪。失败即重开，素材不用解释。"
+    },
+    {
+      "title": "Glory to Valve",
+      "description": "Steam 开始向桌面用户征求匿名帧数调研，用来在商店页显示「你的配置大概能跑多少 FPS」。有人把弹窗玩成「请授权 IP 和社保号」，配文「每次都点 yes，glory to valve」，一天内破 1.4 万赞。评论区跟着起哄：Gabe 要把你推下悬崖你也会说谢谢。核心是对 Valve 的信任梗，不是真把隐私交出去。",
+      "links": [
+        {
+          "label": "原梗帖",
+          "url": "https://x.com/haze_OSIC/status/2122011134752592013",
+          "stats": "1.5 万赞 / 1,133 转 / 48 评 / 21 引用 / 12.5 万曝光"
+        },
+        {
+          "label": "Steam 帧数调研说明（11/14 晚）",
+          "url": "https://x.com/ALegendaryDrops/status/2121714764753645671",
+          "stats": "5.5 万赞 / 1,552 转 / 607 评 / 290 引用 / 241 万曝光"
+        }
+      ],
+      "playableAngle": "弹窗一次比一次离谱（帧数、IP、社保号），全部点同意才能过关；手滑点拒绝就进度清零。前 3 秒「Glory to Valve」大字加疯狂点 Yes，假挑战感很强。"
+    },
+    {
+      "title": "初代 Xbox 开机动画回归",
+      "description": "为庆祝 Xbox 25 周年，官方把 2001 年那套开机动画，以及两套额外的 Xbox 360 开机动画，推送到全系列 Series X|S 和 Xbox One。官帖「We're bringing back the original Xbox boot-up animation」数小时内破 7.7 万赞、近 184 万曝光，是过去 24 小时游戏区声量最高的一条。设置路径：Settings > System > Startup > Animation。",
+      "links": [
+        {
+          "label": "Xbox 官方",
+          "url": "https://x.com/XBOX/status/2122043347078672876",
+          "stats": "7.7 万赞 / 7,971 转 / 1,684 评 / 1,002 引用 / 184 万曝光"
+        },
+        {
+          "label": "charlieINTEL 同步",
+          "url": "https://x.com/charlieINTEL/status/2122085181695861229",
+          "stats": "3,674 赞 / 173 转 / 44 评 / 14 引用 / 14.9 万曝光"
+        }
+      ],
+      "playableAngle": "绿光一闪、经典开机音刚起，玩家要在短窗口里选对「初代 / 360」动画并卡点对齐 Logo。选对就完整放完并弹出成就，选错或节奏断了就黑屏重开。"
+    },
+    {
+      "title": "下班后餐桌（Po robocie, czas na relaks）",
+      "description": "一张波兰家庭餐桌：炖菜、面包、奶酪、牛奶，对面电视亮着——原帖只写了句「下班了，该放松了」。11 月 13 日发出后冲到 24 万赞、1,509 万曝光，被称作「最斯拉夫的一张图」。今天各国还在交作业，加拿大版把枫叶和本土晚餐摆进同一构图，单独拿到 3,607 赞。火的是「忙完一天、食物和电视都刚好在那儿」的安心感。",
+      "links": [
+        {
+          "label": "波兰原帖（持续出圈）",
+          "url": "https://x.com/KuraginAnatol/status/2121284442056798569",
+          "stats": "24.5 万赞 / 1.4 万转 / 2,414 评 / 3,003 引用 / 1,509 万曝光"
+        },
+        {
+          "label": "加拿大版",
+          "url": "https://x.com/ezgicodes/status/2121990626501890374",
+          "stats": "3,607 赞 / 164 转 / 99 评 / 53 引用 / 13.2 万曝光"
+        }
+      ],
+      "playableAngle": "限时把炖菜、面包、奶酪和电视摆进「刚下班回家」构图，摆齐电视亮起过关；菜洒了或电视没开就气氛全无。各国皮肤很好做素材变体。"
+    },
+    {
+      "title": "The Last Ride（最后一程）",
+      "description": "GTA 6 发售前一夜（11 月 18 日），GTA Online 玩家自发组织「The Last Ride」：在洛圣都和平巡游，不追车、不撞人、不惹警察，给这座玩了 13 年的城市道别。一条汇总帖 7,033 赞、24.6 万曝光，评论区已经在说「这回真要告别了」。",
+      "links": [
+        {
+          "label": "活动说明帖",
+          "url": "https://x.com/FearedBuck/status/2122052132497170912",
+          "stats": "7,033 赞 / 250 转 / 163 评 / 78 引用 / 24.6 万曝光"
+        }
+      ],
+      "playableAngle": "日落车队跟驰，只能油门和轻微转向，碰到路人或护栏、警笛一响就全队散场。前 3 秒落日公路加大字 DON'T CRASH，失败/克制的反差很适合假玩法广告。"
+    },
+    {
+      "title": "Marketplace isn't a real place",
+      "description": "有人在 Facebook Marketplace 卖一张桌子，截图里全是离谱买家：要先试用一周、买桌子再送椅子、各种低价砍。配文「Facebook Marketplace isn't a real place. I'm just trying to sell a desk.」11 月 14 日晚发出后冲到 5 万赞，今天还在被当成「线上交易有多魔幻」的万能引用。",
+      "links": [
+        {
+          "label": "原帖（11/14 晚，今日仍在转）",
+          "url": "https://x.com/WestCoast_Goodz/status/2121669753177833625",
+          "stats": "5.1 万赞 / 1,199 转 / 1,023 评 / 243 引用 / 484 万曝光"
+        }
+      ],
+      "playableAngle": "你要在倒计时结束前卖掉桌子，左右划掉「试用一周」「再送把椅子」之类弹窗，留下正经买家。弹窗越来越离谱，划慢了桌子就被人白嫖走。"
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "1",
+      "name": "开机卡点（Boot Sync）",
+      "reason": "Xbox 官帖近 7.7 万赞，绿光开机是全球玩家的共同记忆；玩法就是「选对动画、卡点对齐」，3 秒能看懂，失败即黑屏重开，素材几乎不用重新解释。"
+    },
+    {
+      "id": "2",
+      "name": "最后一程（The Last Ride）",
+      "reason": "GTA 6 倒计时里最有情绪的新角度：不让你炸街，而是「开完这一段别撞」。克制本身就是钩子，落日车队画面好做，失败时警笛一响对比极强。"
+    },
+    {
+      "id": "3",
+      "name": "荣耀归 Valve（Glory Tap）",
+      "reason": "当天最容易转成按钮玩法的梗：弹窗一次比一次离谱，全部点 Yes。制作难度低，文案现成，适合做快速假挑战广告。"
+    }
+  ],
+  "hotTopics": [
+    {
+      "title": "Xbox 把初代开机动画推回 Series X|S 和 Xbox One",
+      "description": "25 周年当天，Xbox 宣布向所有 Series X|S 和 Xbox One 推送 2001 年初代开机动画，并额外提供两套 Xbox 360 开机动画，全天分批生效。官帖数小时内破 7.7 万赞、近 184 万曝光，是过去 24 小时游戏区互动最高的一条，评论区一边教路径（设置-系统-启动-动画）一边喊「把刀锋仪表盘也还回来」。",
+      "links": [
+        {
+          "label": "Xbox 官方",
+          "url": "https://x.com/XBOX/status/2122043347078672876",
+          "stats": "7.7 万赞 / 7,971 转 / 1,684 评 / 1,002 引用 / 184 万曝光"
+        },
+        {
+          "label": "charlieINTEL",
+          "url": "https://x.com/charlieINTEL/status/2122085181695861229",
+          "stats": "3,674 赞 / 173 转 / 44 评 / 14 引用 / 14.9 万曝光"
+        }
+      ]
+    },
+    {
+      "title": "Project Helix 新细节：是能玩 PC 游戏的主机，不是反过来",
+      "description": "在 Xbox 25 周年杂志里，下一代硬件负责人 Jason Ronald 把 Helix 的定位说死：这是一台也能运行你 PC 游戏库的主机，而不是一台顺便能玩主机游戏的 PC。目标是「即开即玩、少折腾驱动和系统更新」，高阶用户仍可深入设置，并提到神经渲染。定价和规格仍未公布。charlieINTEL 的摘录帖拿到 1.3 万赞。",
+      "links": [
+        {
+          "label": "charlieINTEL 摘录",
+          "url": "https://x.com/charlieINTEL/status/2122019076872556719",
+          "stats": "1.3 万赞 / 512 转 / 233 评 / 111 引用 / 51.5 万曝光"
+        },
+        {
+          "label": "新闻簇",
+          "url": "https://x.com/i/trending/2122116504468455554",
+          "stats": "search_news 热点摘要"
+        }
+      ]
+    },
+    {
+      "title": "《光环：战斗进化》迎来 25 周年",
+      "description": "2001 年 11 月 15 日，Halo: Combat Evolved 与初代 Xbox 一起发售。官方发视频祝福「25 years of Halo」，1.1 万赞；账号 25YearsAgoLive 用当年口吻写「一款新的科幻射击游戏发售了」，7,032 赞。和前几天「消防战模式回归、Playback 回看 25 年」不同，今天是发售日本身的纪念高潮。",
+      "links": [
+        {
+          "label": "Halo 官方",
+          "url": "https://x.com/Halo/status/2121981551529382096",
+          "stats": "1.1 万赞 / 2,447 转 / 222 评 / 209 引用 / 19.1 万曝光"
+        },
+        {
+          "label": "25YearsAgoLive",
+          "url": "https://x.com/25YearsAgoLive/status/2122033512169513468",
+          "stats": "7,032 赞 / 807 转 / 89 评 / 80 引用 / 16 万曝光"
+        }
+      ]
+    },
+    {
+      "title": "Shadow Recompiled 在 21 周年当天上线",
+      "description": "社区用静态重编译把 2005 年的《暗影刺猬》做成 Windows / Linux / Steam Deck 原生版本，不走模拟器，需自备合法 Xbox 原盘。项目在游戏 21 周年当天推出 v1.0.0，发布帖 8,776 赞、1,903 转。有人晒出「无需 5090、无需插帧，稳定 1200+ FPS」的对比视频，把「老游戏被救活」的情绪又推了一层。",
+      "links": [
+        {
+          "label": "发布公告",
+          "url": "https://x.com/Sora_yxow/status/2122091743780946051",
+          "stats": "8,776 赞 / 1,903 转 / 191 评 / 295 引用 / 24.2 万曝光"
+        },
+        {
+          "label": "1200+ FPS 对比",
+          "url": "https://x.com/TheSewer56/status/2122089105395793991",
+          "stats": "622 赞 / 134 转 / 12 评 / 10 引用 / 1.5 万曝光"
+        }
+      ]
+    },
+    {
+      "title": "Fortnite 上线海盗初音未来与重音テト",
+      "description": "官方宣布 Cap’n Hatsune Miku 和 Kasane Teto 以海盗船长形象登陆《堡垒之夜》，配文「The duo you didn’t know you needed」。官帖 9,074 赞、41.9 万曝光，商店和短视频里全是发光麦克风、登船舞蹈和双人合拍。虚拟歌姬皮肤再一次证明：强视觉角色本身就能带动话题。",
+      "links": [
+        {
+          "label": "Fortnite 官方",
+          "url": "https://x.com/Fortnite/status/2121966569408667938",
+          "stats": "9,074 赞 / 1,595 转 / 258 评 / 75 引用 / 41.9 万曝光"
+        }
+      ]
+    },
+    {
+      "title": "GTA Online 玩家发起「The Last Ride」告别巡游",
+      "description": "在 GTA 6 于 11 月 19 日发售前一夜，玩家计划 11 月 18 日在洛圣都和平巡游：不追缉、不撞车、不开枪，给玩了 13 年的城市送行。汇总帖 7,033 赞、24.6 万曝光。这是倒计时里少见的「克制」叙事，比新的时长传闻更好做成画面。",
+      "links": [
+        {
+          "label": "活动说明",
+          "url": "https://x.com/FearedBuck/status/2122052132497170912",
+          "stats": "7,033 赞 / 250 转 / 163 评 / 78 引用 / 24.6 万曝光"
+        }
+      ]
+    },
+    {
+      "title": "Steam 征求帧数数据，玩家玩梗「Glory to Valve」",
+      "description": "Valve 开始向桌面用户可选收集匿名帧数，准备在商店页给出按硬件估算的 FPS，逻辑和 Steam Deck 已有的性能提示类似。玩家没吵隐私，反而把弹窗玩成「要 IP 和社保号也点同意」，主梗帖 1.5 万赞。同时对比了其他平台「要数据就会挨骂」的待遇差。",
+      "links": [
+        {
+          "label": "Glory to Valve 原帖",
+          "url": "https://x.com/haze_OSIC/status/2122011134752592013",
+          "stats": "1.5 万赞 / 1,133 转 / 48 评 / 21 引用 / 12.5 万曝光"
+        },
+        {
+          "label": "新闻簇",
+          "url": "https://x.com/i/trending/2122072304523915449",
+          "stats": "search_news 热点摘要"
+        }
+      ]
+    },
+    {
+      "title": "《皮克敏 4》Switch 2 版用户评分跌至 0.6",
+      "description": "有人排出全系列 Metacritic 用户分：前作普遍 8 分以上，《皮克敏 4》原版 8.9，Switch 2 版却掉到 0.6。玩家投诉付费升级依然掉帧、加载变长、缺少键鼠和稳定 60 帧双人，内容也偏复用。配这张表的帖子 1,406 赞但有 41 万曝光；引用帖写「你要是把这成绩单给宫本看，他真会哭」拿到 2,458 赞。",
+      "links": [
+        {
+          "label": "系列评分对照",
+          "url": "https://x.com/PikminData/status/2122010473868771349",
+          "stats": "1,406 赞 / 71 转 / 70 评 / 130 引用 / 41.4 万曝光"
+        },
+        {
+          "label": "「给宫本看他会哭」",
+          "url": "https://x.com/lilifying/status/2122053156892787139",
+          "stats": "2,458 赞 / 121 转 / 21 评 / 1 引用 / 6.6 万曝光"
+        }
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "id": "1",
+      "name": "开机卡点（Boot Sync）",
+      "inspiration": {
+        "text": "Xbox 官宣 Series X|S 和 Xbox One 可换回初代及两套 360 开机动画，官帖 7.7 万赞",
+        "url": "https://x.com/XBOX/status/2122043347078672876"
+      },
+      "coreGameplay": "在短倒计时里点选「初代 / 360」开机动画，并滑动让绿光 Logo 和经典开机音卡在同一拍上。",
+      "adHook": "黑屏突然爆出 2001 年那道绿光和开机音，大字 BOOT UP，三套动画在眼前闪过等你选。",
+      "failSuccessPoint": "卡准则完整放完开机并弹出成就彩带；选错世代或拍点偏离，画面撕裂成雪花，只能重开。",
+      "difficulty": "低",
+      "whyFitUA": "视觉符号人人认得，单一选择+卡点，3 秒看懂，失败即重来，周年情绪现成。"
+    },
+    {
+      "id": "2",
+      "name": "最后一程（The Last Ride）",
+      "inspiration": {
+        "text": "GTA Online 玩家发起 11 月 18 日「The Last Ride」和平告别巡游，汇总帖 7,033 赞",
+        "url": "https://x.com/FearedBuck/status/2122052132497170912"
+      },
+      "coreGameplay": "在日落公路上跟住车队，只控制油门和轻微转向，把车完整开到山顶，全程不能撞、不能惹警察。",
+      "adHook": "洛圣都落日、一列车灯，大字 DON'T CRASH / THE LAST RIDE，镜头先给后视镜里的城市。",
+      "failSuccessPoint": "开到山顶，车队亮灯鸣笛但不爆炸，字幕 13 YEARS；手滑擦到护栏或路人，警笛拉响全队散场，立刻重来。",
+      "difficulty": "中",
+      "whyFitUA": "反差钩子强：大家以为要炸街，规则却是「别惹事」。情绪和操作都一眼能懂，适合做假挑战。"
+    },
+    {
+      "id": "3",
+      "name": "荣耀归 Valve（Glory Tap）",
+      "inspiration": {
+        "text": "Steam 征求帧数数据，玩家把授权弹窗玩成「Glory to Valve」，原帖 1.5 万赞",
+        "url": "https://x.com/haze_OSIC/status/2122011134752592013"
+      },
+      "coreGameplay": "连续弹出权限窗口，全部点同意才能过关，文案一次比一次夸张；点错拒绝就清进度。",
+      "adHook": "Steam 弹窗写着「请授权帧数、IP 和社保号」，手指毫不犹豫砸在 YES 上，大字 GLORY TO VALVE。",
+      "failSuccessPoint": "连点同意会有 Gabe 点头、进度条狂涨的喜剧反馈；手滑点 No，窗口摔碎并强制重开。",
+      "difficulty": "低",
+      "whyFitUA": "只有一个按钮决策，文案即梗，制作成本极低，适合快速出一套假玩法素材。"
+    },
+    {
+      "id": "4",
+      "name": "海盗对拍（Cap'n Chorus）",
+      "inspiration": {
+        "text": "Fortnite 官宣海盗初音未来与重音テト登场，官帖 9,074 赞",
+        "url": "https://x.com/Fortnite/status/2121966569408667938"
+      },
+      "coreGameplay": "按节拍点按或滑动，让两名海盗歌姬的动作和麦克风光点对齐，完成登船合唱。",
+      "adHook": "两名发光海盗虚拟歌姬在甲板上对拍，大字 HIT THE BEAT，第一下落空就会有人掉进海里。",
+      "failSuccessPoint": "拍准则双人合拍、礼炮和金币雨；错拍一人滑入海里，船箫走调，马上重来。",
+      "difficulty": "中",
+      "whyFitUA": "角色辨识度极高，节拍点按是买量常青玩法，皮肤和舞蹈天然适合竖屏前 3 秒。"
+    },
+    {
+      "id": "5",
+      "name": "影子三岔路（Shadow Split）",
+      "inspiration": {
+        "text": "Shadow Recompiled 在《暗影刺猬》21 周年当天上线，发布帖 8,776 赞",
+        "url": "https://x.com/Sora_yxow/status/2122091743780946051"
+      },
+      "coreGameplay": "刺猬持枪冲到三岔路，限时点选英雄 / 黑暗 / 混乱路线，选对进下一段，选错直接坏结局。",
+      "adHook": "暗黑刺猬停在分岔口，三条路分别亮蓝、红、绿，倒计时 3 秒，大字 PICK A SIDE。",
+      "failSuccessPoint": "选对一路开冲、枪火和加速线拉满；选错被坏结局动画吞掉，再给一次重选。",
+      "difficulty": "低",
+      "whyFitUA": "原作就靠多结局出圈，改成 3 秒单次选择，钩子清晰，失败反馈可以做得很夸张。"
+    },
+    {
+      "id": "6",
+      "name": "不是 PC（Helix Plug）",
+      "inspiration": {
+        "text": "Xbox 强调 Project Helix「是能玩 PC 游戏的主机，不是能玩主机游戏的 PC」，摘录帖 1.3 万赞",
+        "url": "https://x.com/charlieINTEL/status/2122019076872556719"
+      },
+      "coreGameplay": "把 PC 游戏盒子拖进一台主机外形的机器，插上即玩；中途要划掉「更新驱动 / 安装系统」弹窗，保持「这是主机」。",
+      "adHook": "一句字幕「It's a console, not a PC」，游戏卡插进去立刻出画面，右上角却冒出 Windows 更新要来搅局。",
+      "failSuccessPoint": "弹窗全划掉就流畅进游戏；点到更新，机器变成吵闹的桌面，进度作废。",
+      "difficulty": "中",
+      "whyFitUA": "用一句官方金句当规则，拖放+清弹窗都是轻操作，主机玩家的情绪点现成。"
+    },
+    {
+      "id": "7",
+      "name": "评分滑坡（Score Slide）",
+      "inspiration": {
+        "text": "《皮克敏 4》Switch 2 版用户分掉到 0.6，对照图 41 万曝光，「给宫本看他会哭」引用 2,458 赞",
+        "url": "https://x.com/PikminData/status/2122010473868771349"
+      },
+      "coreGameplay": "分数从 8.9 往下滑，左右移动托住它，别让它砸到 0.6；途中要避开「掉帧」「复用内容」砖块。",
+      "adHook": "一行 8.9 的高分突然断裂下坠，大字 DON'T LET IT HIT 0.6，宫本表情包在一旁捂脸。",
+      "failSuccessPoint": "托住反弹回 8 分以上就过关；掉到 0.6 地面碎裂，成绩单砸在脚下，一键重试。",
+      "difficulty": "低",
+      "whyFitUA": "数字下跌本身就有紧张感，操作是最经典的左右接物，差评事件传播快、不用科普。"
+    },
+    {
+      "id": "8",
+      "name": "一跳再来（Meat Again）",
+      "inspiration": {
+        "text": "Team Meat 公布《Super Meat Boy Again+》重制预告：新画面、新关卡、Danny B 配乐回归（11/14 晚官宣，今日仍在讨论）",
+        "url": "https://x.com/SuperMeatBoy/status/2121689737597534416"
+      },
+      "coreGameplay": "点按起跳、松开落地，控制鲜红肉块穿过锯齿和盐粒，一次碰伤就碎，立刻重试下一跳。",
+      "adHook": "肉块踩在锯齿边缘蓄力，大字 ONE MORE JUMP，镜头先给对面那一格安全平台。",
+      "failSuccessPoint": "跳准则肉块砸进终点、血花变成彩带；碰刺就碎成肉酱，0.3 秒重生，挫败和爽感叠在同一套动作上。",
+      "difficulty": "低",
+      "whyFitUA": "精度跳跃是 playable 买量常青树，视觉血腥但不复杂，失败重开频率天然适合广告循环。"
+    },
+    {
+      "id": "9",
+      "name": "空钱包伸手（Broke Paw）",
+      "inspiration": {
+        "text": "空钱包乞讨猫原帖仍在刷屏，40.3 万赞、1,437 万曝光",
+        "url": "https://x.com/catincrisis__/status/2121548192168780224"
+      },
+      "coreGameplay": "把掉下来的硬币拖进猫捧着的空钱包，同时避开账单和购物车；钱包要在倒计时结束前被填满。",
+      "adHook": "猫把空钱包伸到镜头前，眼睛直视你，大字 I'M BROKE，第一枚硬币叮一声落进去。",
+      "failSuccessPoint": "填满则猫点头、钱包鼓起过关；硬币掉光或被账单吸走，猫更委屈地再伸爪，诱导再试一次。",
+      "difficulty": "低",
+      "whyFitUA": "表情包全球通用，拖放硬币规则极简，失败表情本身就是钩子，适合做轻量休闲买量。"
+    },
+    {
+      "id": "10",
+      "name": "下班摆桌（After Work Table）",
+      "inspiration": {
+        "text": "波兰「下班后餐桌」图持续出圈，今日已出现各国版本，加拿大版 3,607 赞",
+        "url": "https://x.com/ezgicodes/status/2121990626501890374"
+      },
+      "coreGameplay": "限时把炖菜、面包、奶酪、牛奶和遥控器拖到桌上，最后点亮电视，组成「刚下班回家」的构图。",
+      "adHook": "空荡厨房、门口钥匙一响，大字 TIME TO RELAX，菜和电视遥控器同时从两边飞入画面。",
+      "failSuccessPoint": "摆齐且电视亮起，暖光铺满过关；菜洒了或电视没开，房间变冷清，倒计时归零重来。",
+      "difficulty": "低",
+      "whyFitUA": "生活场景比游戏梗更易跨文化，摆放+点亮是轻操作，各国餐桌皮肤能直接做素材迭代。"
+    }
+  ],
+  "notes": [
+    "数据采集时间为 2026-11-16 09:20 前后（北京时间），互动数字以当时接口返回为准，之后还会继续上涨。",
+    "所有帖子链接与互动数据均来自 X 公共只读接口的真实返回；新闻簇链接来自 search_news 的 x.com/i/trending/ URL。未编造帖子或数据。",
+    "「空钱包猫」「下班后餐桌」「Marketplace isn't a real place」以及 Super Meat Boy Again+ 官宣帖的原发时间略早于本次 24 小时窗口，但在窗口内仍明显刷屏或被新闻簇持续收录，条目中已注明原发时间。",
+    "已避开近几日用过的方向：Skyrim「终于醒了」类醒来钩子（11-15）、Xbox Playback 回放轴与消防战线（11-13）、GTA「真假迈阿密」鉴别（11-12），以及反复出现的倒计时/预载体积玩法。GTA 今天改用「和平告别巡游」新角度。",
+    "search_posts_all 不支持 min_likes 等互动过滤，热帖是在时间窗内检索后按赞/转/引用/曝光排序选出。",
+    "全球趋势当日以 NFL（Cowboys / 49ers）和日综标签（#ブラックサンダーとミルクマニア、#ZIPフリースロー毎日チャレンジ）为主，前者缺少可转译的单一玩法钩子，后者多为应援刷屏，故未单列进热点。"
+  ]
+}
